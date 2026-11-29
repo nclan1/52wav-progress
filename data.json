@@ -1540,7 +1540,7 @@
           "secondSourceElevationFt": 2850.2,
           "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=6929",
           "done": true,
-          "date": null
+          "date": "2025-08-20"
         }
       ],
       "secondSourceElevationFt": 2850.2,
@@ -1553,12 +1553,15 @@
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6929",
       "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
-        "date": null,
-        "route": "",
-        "miles": null,
-        "gainFt": null,
-        "note": "",
-        "photo": null
+        "date": "2025-08-20",
+        "route": "Mount Willard Trail",
+        "miles": 3.2,
+        "gainFt": 931,
+        "note": "First white mountain hike. First taste of incredible view!! Went with friend from high school. Amazing view of the valley. Very straight forward trail. Would love to come again someday.",
+        "photo": {
+          "url": "https://raw.githubusercontent.com/nclan1/52wav-progress/main/photos/37-f17916bf-2daa-49b3-a5c9-bd87cf0a49d0.jpg",
+          "alt": "Big valley of Crawford notch"
+        }
       }
     },
     {
