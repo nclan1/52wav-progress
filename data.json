@@ -1029,7 +1029,7 @@
           "secondSourceElevationFt": 3170,
           "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=6744",
           "done": true,
-          "date": null
+          "date": "2025-08-24"
         }
       ],
       "secondSourceElevationFt": 3170,
@@ -1042,12 +1042,15 @@
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6744",
       "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
-        "date": null,
-        "route": "",
-        "miles": null,
-        "gainFt": null,
-        "note": "",
-        "photo": null
+        "date": "2025-08-24",
+        "route": "Mount Monadnock via White Dot and White Cross Trails",
+        "miles": 4,
+        "gainFt": 1771,
+        "note": "Nice simple start. Got harder and harder. Several jump scares because when I looked up it was just vertical. First hike in a while and it was a hard one. Scrambling a lot! Warm then got colder up top. Super super cloudy. No view so sad. Cramped up at the top too unfortunately.",
+        "photo": {
+          "url": "https://raw.githubusercontent.com/nclan1/52wav-progress/main/photos/25-86305610-a096-4d6b-bcdc-c80c670fcdac.jpg",
+          "alt": "Very cloudy summit"
+        }
       }
     },
     {
