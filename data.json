@@ -1,8 +1,9 @@
 {
   "title": "Nolan's 52WAV Progression",
   "edition": 2025,
-  "nextUp": [51, 52],
-  "seedNote": "Nolan confirmed Mt. Willard and Mt. Monadnock complete, with Mt. Morgan and Mt. Percival as the next outing. Morgan and Percival remain separate entries. Dates, routes, miles, elevation gain, notes and photos have not been supplied.",
+  "nextUp": [
+    52
+  ],
   "bundlePolicy": "The official 2025 list requires both Doubleheads for one entry, and Welch plus Dickey for one entry. Middle Sister, Eagle Crag and Owlshead are individual entries. Morgan/Percival and North/South Baldface remain separate entries, even when hiked together.",
   "sources": [
     "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
@@ -109,7 +110,10 @@
           "elevationFt": 2465,
           "secondSourceElevationFt": 2460,
           "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=25448",
-          "secondSourceElevationRangeFt": [2460, 2500],
+          "secondSourceElevationRangeFt": [
+            2460,
+            2500
+          ],
           "secondSourceElevationQualifier": "lower bound of closed contour",
           "done": false,
           "date": null
@@ -125,7 +129,10 @@
       "townSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
       "replacesUserEntry": "Mt. Starr King",
       "nameNotes": "Official Bald Peak, Easton, on the trail to the Kinsmans; not Bald Mountain or another Bald Peak.",
-      "secondSourceElevationRangeFt": [2460, 2500],
+      "secondSourceElevationRangeFt": [
+        2460,
+        2500
+      ],
       "secondSourceElevationQualifier": "lower bound of closed contour, not exact point elevation",
       "secondSourceElevationDatum": "NAVD88",
       "viewRating": null,
@@ -644,7 +651,10 @@
           "elevationFt": 3426,
           "secondSourceElevationFt": 3400,
           "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=136676",
-          "secondSourceElevationRangeFt": [3400, 3440],
+          "secondSourceElevationRangeFt": [
+            3400,
+            3440
+          ],
           "secondSourceElevationQualifier": "lower bound of closed contour",
           "done": false,
           "date": null
@@ -654,7 +664,10 @@
       "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
       "elevationDifferenceFt": 26,
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-      "secondSourceElevationRangeFt": [3400, 3440],
+      "secondSourceElevationRangeFt": [
+        3400,
+        3440
+      ],
       "secondSourceElevationQualifier": "lower bound of closed contour, not exact point elevation",
       "secondSourceElevationDatum": "NGVD29",
       "nameNotes": "Use the southwest/south summit ledges, not the difficult true summit. Peakbagger explicitly says 52WAV hikers need only reach these ledges (pid=136676).",
@@ -1191,7 +1204,10 @@
           "elevationFt": 3020,
           "secondSourceElevationFt": 3020,
           "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=23548",
-          "secondSourceElevationRangeFt": [3020, 3040],
+          "secondSourceElevationRangeFt": [
+            3020,
+            3040
+          ],
           "secondSourceElevationQualifier": "lower bound of closed contour",
           "done": false,
           "date": null
@@ -1201,7 +1217,10 @@
       "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
       "elevationDifferenceFt": 0,
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-      "secondSourceElevationRangeFt": [3020, 3040],
+      "secondSourceElevationRangeFt": [
+        3020,
+        3040
+      ],
       "secondSourceElevationQualifier": "lower bound of closed contour, not exact point elevation",
       "secondSourceElevationDatum": "NAVD88",
       "nameNotes": "Eagle Crag alone in the official 2025 list; Mt. Meader is not a required summit. This differs from the older NH Family Hikes paired entry.",
@@ -1599,7 +1618,10 @@
           "elevationFt": 2772,
           "secondSourceElevationFt": 2760,
           "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12605",
-          "secondSourceElevationRangeFt": [2760, 2780],
+          "secondSourceElevationRangeFt": [
+            2760,
+            2780
+          ],
           "secondSourceElevationQualifier": "lower bound of closed contour",
           "done": false,
           "date": null
@@ -1609,7 +1631,10 @@
       "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
       "elevationDifferenceFt": 12,
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-      "secondSourceElevationRangeFt": [2760, 2780],
+      "secondSourceElevationRangeFt": [
+        2760,
+        2780
+      ],
       "secondSourceElevationQualifier": "lower bound of closed contour, not exact point elevation",
       "secondSourceElevationDatum": "NAVD88",
       "range": "Moat",
@@ -2105,17 +2130,23 @@
           "elevationFt": 2213,
           "secondSourceElevationFt": 2200,
           "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12549",
-          "secondSourceElevationRangeFt": [2200, 2240],
+          "secondSourceElevationRangeFt": [
+            2200,
+            2240
+          ],
           "secondSourceElevationQualifier": "lower bound of closed contour",
-          "done": false,
-          "date": null
+          "done": true,
+          "date": "2026-11-29"
         }
       ],
       "secondSourceElevationFt": 2200,
       "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
       "elevationDifferenceFt": 13,
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-      "secondSourceElevationRangeFt": [2200, 2240],
+      "secondSourceElevationRangeFt": [
+        2200,
+        2240
+      ],
       "secondSourceElevationQualifier": "lower bound of closed contour, not exact point elevation",
       "secondSourceElevationDatum": "NAVD88",
       "elevationNotes": "Official 2025 page gives Morgan 2213 ft and Percival 2200 ft. Peakbagger gives Morgan 2200-2240 ft and Percival 2212 ft NGVD29. Do not silently swap the official displayed heights; discrepancy remains.",
@@ -2125,12 +2156,15 @@
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12549",
       "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
-        "date": null,
-        "route": "",
-        "miles": null,
-        "gainFt": null,
-        "note": "",
-        "photo": null
+        "date": "2026-11-29",
+        "route": "Mount Morgan and Mount Percival Loop",
+        "miles": 5.4,
+        "gainFt": 1512,
+        "note": "The ascent up Mount Morgan was well marked and fairly manageable until the steep final stretch and ladder section. Navigation between the two summits and on the descent a little confusing and had to check my map a few times. The descent down Mount Percival was def steeper, rockier, and slippery bc of fallen leaves. Both summits very beautiful views and plenty of space to sit. Very bright though",
+        "photo": {
+          "url": "https://raw.githubusercontent.com/nclan1/52wav-progress/main/photos/51-cf39320e-1916-4c9b-af63-fc7419ef348e.jpg",
+          "alt": "Sitting above the lakes, with a snack in hand"
+        }
       }
     },
     {
