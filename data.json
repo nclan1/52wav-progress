@@ -1,9 +1,7 @@
 {
   "title": "Nolan's 52WAV Progression",
   "edition": 2025,
-  "nextUp": [
-    52
-  ],
+  "nextUp": [],
   "bundlePolicy": "The official 2025 list requires both Doubleheads for one entry, and Welch plus Dickey for one entry. Middle Sister, Eagle Crag and Owlshead are individual entries. Morgan/Percival and North/South Baldface remain separate entries, even when hiked together.",
   "sources": [
     "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
@@ -2185,8 +2183,8 @@
           "elevationFt": 2200,
           "secondSourceElevationFt": 2212,
           "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12555",
-          "done": false,
-          "date": null
+          "done": true,
+          "date": "2026-11-29"
         }
       ],
       "secondSourceElevationFt": 2212,
@@ -2200,12 +2198,15 @@
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12555",
       "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
-        "date": null,
-        "route": "",
-        "miles": null,
-        "gainFt": null,
-        "note": "",
-        "photo": null
+        "date": "2026-11-29",
+        "route": "Mount Morgan and Mount Percival Loop",
+        "miles": 5.4,
+        "gainFt": 1512,
+        "note": "Same as mt. Morgan notes",
+        "photo": {
+          "url": "https://raw.githubusercontent.com/nclan1/52wav-progress/main/photos/52-4e06d3b3-6a46-4545-b3d6-5da2dcb3623d.jpg",
+          "alt": "View of mountains above"
+        }
       }
     }
   ]
