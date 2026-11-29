@@ -1,2178 +1,1723 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="Nolan’s progress hiking New Hampshire’s 52 With a View, 2025 edition."><title>Nolan's 52WAV Progression</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⛰️%3C/text%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet"><style>:root,[data-theme=light]{color-scheme:light;--bg:#e9e7e3;--fg:#1a1a19;--mut:#55534f;--line:#c4c1ba;--ph:#d7d4ce;--acc:#ff4f00}@media (prefers-color-scheme:dark){:root:not([data-theme]){color-scheme:dark;--bg:#161615;--fg:#eceae6;--mut:#a29f98;--line:#34332f;--ph:#262523;--acc:#ff5a1f}}[data-theme=dark]{color-scheme:dark;--bg:#161615;--fg:#eceae6;--mut:#a29f98;--line:#34332f;--ph:#262523;--acc:#ff5a1f}*{box-sizing:border-box}[hidden]{display:none!important}html{background:var(--bg);color:var(--fg);font-variant-numeric:tabular-nums;scroll-padding-top:20px}body{margin:0;font:400 16px/1.5 "Inter Tight",system-ui,sans-serif}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;background:0 0;border:0;border-radius:0}button:disabled{cursor:default;color:var(--mut)}[tabindex]:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,textarea:focus-visible{outline:2px solid var(--acc);outline-offset:3px}::selection{background:var(--acc);color:var(--bg)}a{color:inherit;text-decoration:none;background:linear-gradient(var(--acc),var(--acc)) left bottom/0 2px no-repeat}a:hover{background-size:100% 2px}h1,h2,h3,p{margin:0}h1{font-size:28px;line-height:1.25;font-weight:500;letter-spacing:-.02em}h2{font-size:22px;line-height:1.25;font-weight:500;letter-spacing:-.02em}h3{font-size:16px;font-weight:500}.container{max-width:1120px;margin:auto;padding:0 40px;min-width:0}.mono{font:400 11px/1.65 "JetBrains Mono",ui-monospace,monospace;letter-spacing:0}.muted{color:var(--mut)}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.skip{position:fixed;top:8px;left:20px;z-index:20;padding:12px;background:var(--bg);transform:translateY(-160%)}.skip:focus{transform:none}header{border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}.header-inner{min-height:88px;display:flex;justify-content:space-between;align-items:center;gap:24px}.themes{display:flex;gap:16px;flex-shrink:0}.themes button{padding:0;min-height:44px;position:relative;color:var(--mut)}.themes button[aria-pressed=true]{color:var(--fg)}.themes button[aria-pressed=true]:after{content:"";position:absolute;bottom:7px;height:2px;background:var(--acc);left:0;right:0}.intro{padding:40px 0 32px;display:flex;justify-content:space-between;gap:20px;align-items:baseline}.intro p{font-size:18px}.edition{white-space:nowrap}.totals{display:grid;grid-template-columns:1fr 1fr 1fr 1.5fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0;gap:24px}.total .number{font-size:28px;line-height:1.25;font-weight:500}.denominator{color:var(--mut);font-size:18px}.next-total{border-left:1px solid var(--line);padding-left:28px;display:flex;flex-direction:column;justify-content:center}.next-label{display:flex;gap:8px;align-items:center}.dot{width:6px;height:6px;border-radius:50%;background:var(--acc);display:inline-block}.next-total button{text-align:left;padding:4px 0;font-weight:500}.explorer{display:grid;grid-template-columns:minmax(0,1fr) 308px;min-height:640px;border-bottom:1px solid var(--line)}.map-area{min-width:0;position:relative;display:flex;flex-direction:column}.map-heading{position:absolute;top:24px;left:0;z-index:1;pointer-events:none}.map-heading p+p{margin-top:4px}.map-stage{width:100%;height:606px;position:relative;overflow:hidden}.map-stage svg{width:100%;height:100%;display:block;touch-action:pan-y;user-select:none}.state{fill:var(--ph);fill-opacity:0.32;stroke:var(--mut);stroke-width:1;vector-effect:non-scaling-stroke}.grid-line{stroke:var(--line);stroke-width:.5;stroke-dasharray:2 6}.map-label{fill:var(--mut);font:10px "JetBrains Mono",ui-monospace,monospace;letter-spacing:1px}.pin{cursor:pointer;outline:0}.pin .hit{fill:transparent;stroke:none;r:12}.pin .outer{stroke:var(--fg);stroke-width:1.2;fill:var(--bg)}.pin.complete .outer{fill:var(--acc);stroke:var(--acc)}.pin .half{fill:var(--acc)}.pin .next-ring{fill:none;stroke:var(--acc);stroke-width:1.2}.pin .selected-ring{fill:none;stroke:var(--fg);stroke-width:1;stroke-dasharray:2 2}.pin:focus-visible .outer,.pin:hover .outer{stroke:var(--acc);stroke-width:2.5}.pin text{font:11px "JetBrains Mono",ui-monospace,monospace;fill:var(--fg);paint-order:stroke;stroke:var(--bg);stroke-width:4;stroke-linejoin:round}.leader{stroke:var(--mut);stroke-width:.6;opacity:.65;pointer-events:none}.anchor{fill:var(--mut);r:1.3}.map-controls{position:absolute;bottom:100px;left:0;display:flex;border:1px solid var(--line);background:var(--bg)}.map-controls button{min-width:44px;min-height:44px;padding:0 14px}.map-controls button+button{border-left:1px solid var(--line)}.map-controls svg{width:14px;height:14px;vertical-align:middle}.map-help{position:absolute;bottom:52px;left:0;max-width:calc(100% - 16px);background:var(--bg);pointer-events:none}.map-legend{display:flex;gap:20px;padding:0 0 24px;flex-wrap:wrap}.key{display:inline-flex;align-items:center;gap:8px}.key i{display:inline-block;width:9px;height:9px;border:1px solid var(--fg);position:relative}.key.complete i{background:var(--acc);border-color:var(--acc)}.key.partial i:after{content:"";position:absolute;inset:0 50% 0 0;background:var(--acc)}.detail{border-left:1px solid var(--line);padding:24px 0 28px 28px;min-width:0;align-self:stretch}.detail-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}.close-detail{display:none;min-height:44px;min-width:44px;font-size:22px}.detail h2{margin-bottom:10px}.status{display:inline-flex;align-items:center;gap:8px;margin-bottom:24px}.status-mark{display:inline-block;width:8px;height:8px;border:1px solid var(--fg)}.status-mark.complete{background:var(--acc);border-color:var(--acc)}.status-mark.partial{background:var(--ph);border-left:4px solid var(--acc)}dl{display:grid;grid-template-columns:82px minmax(0,1fr);gap:10px;margin:0 0 24px;font:400 12px/1.65 "JetBrains Mono",ui-monospace,monospace}dt{color:var(--mut)}dd{margin:0;overflow-wrap:anywhere}.summits{border-top:1px solid var(--line);padding-top:20px}.summits ul{list-style:none;padding:0;margin:10px 0 20px}.summits li{padding:8px 0;display:flex;gap:10px;align-items:flex-start}.summits input{accent-color:var(--acc);margin:5px 0 0;width:14px;height:14px;flex:none}.summit-date{display:block;color:var(--mut);font-size:11px}.empty-log{border-top:1px solid var(--line);padding-top:20px}.empty-log p{margin-top:8px}.photo{aspect-ratio:4/3;display:block;width:100%;object-fit:cover;background:var(--ph);margin:20px 0}.photo-placeholder{display:grid;place-items:center;color:var(--mut);font:11px "JetBrains Mono",ui-monospace,monospace}.trip-note{white-space:pre-wrap;margin:16px 0;overflow-wrap:anywhere}.source-link{display:inline-block;margin-top:20px;font:11px/1.65 "JetBrains Mono",ui-monospace,monospace}.data-note{font-size:11px;margin-top:12px;color:var(--mut)}.progress-section{padding:56px 0;border-bottom:1px solid var(--line)}.section-top{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:20px}.section-top h2{font-size:18px}.strip{display:grid;grid-template-columns:repeat(26,minmax(0,1fr));gap:8px}.cell{border:1px solid var(--line);aspect-ratio:1;min-width:0;padding:0;position:relative}.cell[aria-pressed=true]{border-color:var(--fg)}.cell.next{outline:1px solid var(--acc);outline-offset:2px}.cell.complete.visible{background:var(--acc);border-color:var(--acc)}.cell.partial.visible:before{content:"";position:absolute;inset:0 50% 0 0;background:var(--acc)}.strip-endpoints{display:flex;justify-content:space-between;margin-top:10px}.progress-caption{margin-top:20px}.list-section{padding:56px 0}.list-tools{display:flex;gap:20px;align-items:center}.search{background:0 0;border:0;border-bottom:1px solid var(--line);padding:8px 0;font:12px/1.65 "JetBrains Mono",ui-monospace,monospace;min-width:0;width:220px;min-height:44px}.search::placeholder{color:var(--mut)}.peak-list{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}.peak-row{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:52px;padding:10px 0;border-bottom:1px solid var(--line);text-align:left}.peak-row[aria-pressed=true] .peak-name{text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:5px}.peak-row:hover .peak-name{color:var(--mut)}.peak-row .row-meta{display:flex;gap:10px;align-items:center}.row-complete{display:inline-block;width:8px;height:8px;background:var(--acc)}.row-partial{width:8px;height:8px;border:1px solid var(--fg);border-left:4px solid var(--acc)}footer{border-top:1px solid var(--line);padding:28px 0 40px}footer p+p{margin-top:8px}.source-details{margin-top:24px}.source-details summary{cursor:pointer;min-height:44px;padding:8px 0}.source-details p{max-width:76ch;margin:12px 0}.source-details a{overflow-wrap:anywhere}.source-details ul{padding-left:20px;max-width:76ch}.source-details li{margin:8px 0}.sheet-backdrop{display:none}.no-results{padding:20px 0}@media (prefers-reduced-motion:no-preference){a{transition:background-size 220ms}.cell.complete.visible{animation:fill-in 160ms both;animation-delay:calc(var(--i) * 40ms)}@keyframes fill-in{from{background:0 0}to{background:var(--acc)}}}@media (pointer:coarse){.pin .hit{r:22}.cell{min-height:24px}.strip{gap:14px}.peak-row{min-height:56px}}@media (min-width:600px) and (max-width:850px){.header-inner{align-items:flex-start;padding-top:24px;padding-bottom:16px;flex-direction:column;gap:8px}.explorer{grid-template-columns:minmax(0,1fr) 260px}.detail{padding-left:20px}.totals{grid-template-columns:1fr 1fr 1fr}.next-total{grid-column:1/-1;border-left:0;border-top:1px solid var(--line);padding:16px 0 0;flex-direction:row;justify-content:space-between;align-items:center}.strip{grid-template-columns:repeat(13,minmax(0,1fr))}.map-heading{max-width:170px}.map-help{max-width:160px}.map-stage{height:620px}.peak-list{column-gap:24px}}@media (max-width:599px){.container{padding:0 20px}h1{font-size:22px}.header-inner{align-items:flex-start;flex-direction:column;padding-top:20px;padding-bottom:10px;gap:8px;min-height:72px}.themes{gap:20px}.intro{padding:32px 0 24px;display:block}.intro p{font-size:16px}.edition{margin-top:12px;display:block}.totals{grid-template-columns:1fr 1fr 1fr;gap:16px;padding:20px 0}.total .number{font-size:28px}.denominator{font-size:14px}.next-total{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;border-left:0;border-top:1px solid var(--line);padding:16px 0 0;gap:12px}.explorer{display:block;min-height:0}.map-stage{height:560px}.map-heading{top:20px;max-width:150px}.map-help{bottom:52px;font-size:10px}.map-legend{gap:16px;padding-bottom:24px;font-size:10px}.map-controls{bottom:116px}.detail{display:none;position:fixed;z-index:11;bottom:0;left:0;right:0;background:var(--bg);border:1px solid var(--line);border-bottom:0;padding:8px 20px max(24px,env(safe-area-inset-bottom));max-height:80dvh;overflow-y:auto;overscroll-behavior:contain}.detail.sheet-open{display:block}.detail-top{margin-bottom:12px;position:sticky;top:-8px;background:var(--bg);z-index:1;min-height:44px}.close-detail{display:block}.sheet-backdrop.open{display:block;position:fixed;inset:0;background:var(--bg);opacity:.8;z-index:10}.list-section,.progress-section{padding-top:40px;padding-bottom:40px}.strip{grid-template-columns:repeat(13,minmax(0,1fr));gap:8px}.cell{min-height:0}.list-tools{width:100%;justify-content:space-between;gap:12px}.list-section .section-top{flex-wrap:wrap;gap:12px}.search{width:100%}.peak-list{grid-template-columns:1fr}.peak-row{min-height:52px}.section-top h2{font-size:18px}.section-top{gap:12px}.strip-endpoints{font-size:10px}footer{padding-bottom:32px}}</style><script>try{const t=localStorage.getItem("52wav-theme");"light"!==t&&"dark"!==t||(document.documentElement.dataset.theme=t)}catch{}</script></head><body><a href="#main" class="skip">Skip to the map</a><header><div class="container header-inner"><h1>Nolan's 52WAV Progression</h1><nav class="themes mono" aria-label="Color theme"><button data-theme-choice="system" aria-pressed="true">System</button><button data-theme-choice="light" aria-pressed="false">Light</button><button data-theme-choice="dark" aria-pressed="false">Dark</button></nav></div></header><main class="container" id="main" tabindex="-1"><div class="intro"><p>The New Hampshire 52 With a View list.</p><span class="edition mono muted">2025 edition / a personal hiking log</span></div><section class="totals" aria-label="Hiking totals"><div class="total"><p class="mono muted">Peaks complete</p><p class="number"><span id="complete-total">0</span><span class="denominator"> / 52</span></p></div><div class="total"><p class="mono muted">Miles hiked</p><p class="number" id="miles-total">0.0</p></div><div class="total"><p class="mono muted">Elevation gain · ft</p><p class="number" id="gain-total">0</p></div><div class="next-total"><span class="next-label mono muted"><i class="dot" aria-hidden="true"></i>Next up</span><button id="next-button">Mt. Morgan &amp; Mt. Percival</button></div></section><section class="explorer" aria-label="Explore the 52 peaks"><div class="map-area"><div class="map-heading mono"><p>New Hampshire</p><p class="muted">52 entries / under 4,000 ft</p></div><div class="map-stage"><svg id="map" viewBox="0 0 700 680" preserveAspectRatio="none" role="group" aria-label="Interactive map of New Hampshire’s 52 With a View peaks" aria-describedby="map-instructions"><defs><clipPath id="half-pin"><rect x="-6" y="-6" width="6" height="12"/></clipPath></defs><svg id="geography" viewBox="0 0 700 680" preserveAspectRatio="xMidYMid meet"><path class="state" id="state-outline" d="M519.17,576.82L520.24,576.99L519.68,577.66L519.17,576.82ZM517.55,578.51L518.27,578.95L517.55,578.51ZM517.37,577.02L517.97,576.93L517.37,577.02ZM197.10,604.14L197.83,597.11L201.16,594.66L201.58,591.25L202.54,590.37L202.05,584.31L200.86,582.82L201.26,581.71L209.64,577.52L210.94,577.95L212.97,575.56L212.35,574.10L212.75,572.47L215.94,570.43L212.84,566.18L213.20,562.85L212.02,560.22L217.19,553.82L216.05,549.61L217.70,547.02L217.73,545.48L216.07,543.16L216.41,541.93L214.57,541.24L213.71,539.13L214.60,538.03L214.48,533.93L215.99,532.26L214.85,529.45L216.94,527.19L216.48,523.61L217.61,520.45L216.78,516.16L220.64,512.10L223.95,502.94L221.48,498.83L224.84,493.28L220.98,492.00L220.55,488.96L222.57,485.57L224.77,472.53L224.44,468.98L226.23,466.18L226.37,463.25L223.44,458.84L224.16,455.77L226.46,452.81L226.50,445.60L235.07,439.62L234.09,435.56L235.28,433.08L234.97,431.98L237.46,430.38L237.47,427.45L239.08,424.51L238.95,418.83L239.87,416.42L244.49,410.45L250.73,407.69L253.40,403.34L255.55,402.15L255.48,399.19L259.17,394.00L258.23,391.11L259.35,388.31L258.41,383.45L259.25,381.38L261.73,380.60L260.93,377.26L263.17,376.37L264.48,373.43L269.61,369.49L269.91,363.67L271.96,362.92L273.15,361.18L272.92,359.90L274.43,359.40L270.56,358.77L270.98,354.69L270.18,353.01L272.28,351.33L272.59,348.53L274.65,349.62L273.79,346.98L275.84,347.05L277.18,344.54L276.60,342.26L279.23,340.94L278.38,339.03L280.09,338.97L281.48,336.62L280.89,334.92L284.31,334.52L282.11,332.47L284.01,331.97L284.47,329.86L282.95,329.06L281.58,330.48L280.45,327.51L280.91,325.42L283.47,324.24L284.05,322.96L282.65,321.52L282.49,318.59L283.14,317.39L280.80,314.86L278.62,310.05L281.65,299.33L279.68,295.29L279.88,292.60L278.46,292.79L278.74,290.81L279.83,288.83L284.17,285.26L284.15,281.30L288.96,280.50L291.54,279.25L292.73,277.55L300.32,277.93L304.64,275.15L310.77,277.74L320.42,273.80L320.41,267.77L322.75,267.26L322.22,265.58L323.81,263.96L326.35,263.84L329.11,262.25L332.38,263.49L333.32,261.72L339.04,260.76L342.27,257.79L343.22,257.89L342.84,256.25L346.09,254.68L347.28,250.49L349.53,249.63L348.14,247.93L350.56,245.34L351.76,245.44L350.21,246.76L351.53,247.46L353.04,244.91L356.11,244.82L357.02,241.57L358.34,241.79L358.03,240.32L359.86,241.22L356.95,237.03L358.83,236.66L360.65,233.39L356.48,229.95L356.64,228.40L358.05,227.32L362.80,227.62L363.00,226.34L364.68,226.10L363.56,223.91L364.88,224.68L366.72,222.64L365.95,222.32L366.25,221.22L364.73,221.60L364.95,220.38L363.40,221.15L364.25,219.60L362.27,219.45L363.66,218.57L363.61,214.21L364.97,214.71L363.08,213.54L364.76,213.12L362.10,211.74L362.99,210.73L362.17,208.28L359.52,208.58L360.23,207.74L358.10,206.66L358.16,204.30L359.08,203.70L356.65,202.72L356.34,199.61L356.97,198.47L355.92,198.08L355.98,196.48L352.89,192.86L353.17,191.58L351.64,191.41L351.83,188.39L350.71,186.26L353.23,185.41L357.25,179.61L359.37,179.16L360.76,177.27L361.20,174.16L359.84,172.46L360.41,171.26L362.25,170.68L364.12,167.67L363.36,164.99L364.57,163.77L364.34,162.28L367.83,159.63L372.42,152.82L373.44,152.85L373.70,151.25L372.61,151.34L368.77,145.16L369.61,145.28L370.12,144.09L369.45,142.77L369.90,139.70L368.72,139.73L369.45,138.87L368.76,139.09L365.74,135.08L367.16,133.77L366.59,132.99L368.48,131.38L371.89,129.99L374.31,131.55L375.83,131.29L376.47,129.78L378.48,128.80L372.42,128.86L374.08,122.19L372.45,121.88L371.75,120.48L372.98,119.75L372.95,116.27L374.41,116.21L375.79,113.42L377.86,113.30L378.44,111.33L381.02,108.81L380.84,107.61L384.41,104.55L384.63,102.46L383.02,100.49L384.76,98.08L386.73,91.12L389.56,87.02L388.66,84.42L386.62,83.84L382.00,79.50L385.82,80.60L388.76,78.43L391.70,80.46L393.07,77.92L396.30,76.07L395.31,73.19L395.73,72.44L399.76,71.73L400.53,70.21L404.30,68.61L405.62,66.56L408.39,65.26L409.00,66.86L411.62,67.24L412.53,71.86L415.01,72.81L417.23,76.86L422.69,75.86L425.57,79.03L428.57,76.73L431.05,79.16L433.70,77.81L436.36,71.40L437.78,70.51L438.06,69.65L437.22,69.19L438.14,66.98L439.37,65.38L441.67,64.60L450.45,207.60L454.15,294.86L457.41,397.46L460.13,446.34L462.70,448.30L463.76,450.57L463.32,452.87L461.88,452.77L461.65,453.71L463.23,456.83L463.11,459.64L460.65,464.84L460.92,466.03L459.88,466.77L462.00,468.47L461.09,472.70L462.05,475.37L457.79,480.66L458.49,484.29L457.65,486.11L461.04,496.17L463.40,498.48L466.77,497.71L467.09,499.29L470.21,501.44L470.13,503.98L471.82,504.73L471.20,507.63L472.81,507.53L472.33,508.54L474.44,509.59L475.24,511.85L478.30,513.48L479.14,515.42L481.61,515.85L482.38,518.36L485.83,519.46L487.19,522.40L485.99,524.59L485.59,529.33L484.10,530.73L484.90,533.39L483.19,539.49L484.14,543.40L492.27,550.70L494.38,551.41L496.04,554.20L499.08,555.56L504.32,555.23L504.77,558.69L503.49,559.05L503.39,562.18L502.26,564.68L500.35,566.21L499.70,568.87L498.13,570.03L497.11,573.63L495.20,574.73L493.49,580.31L489.80,585.02L489.03,588.46L489.67,589.81L487.35,590.99L485.93,599.90L480.73,602.39L474.50,597.63L469.73,596.75L467.09,597.19L461.16,600.62L450.42,602.80L447.71,606.10L444.94,614.42L433.60,611.09L428.11,613.89L424.71,617.85L425.42,629.53L418.43,627.53L414.85,628.43L411.13,632.10L406.76,638.46L213.49,631.89L211.07,627.70L210.32,624.33L208.07,621.86L206.94,621.76L205.27,623.63L203.93,623.29L205.13,620.22L200.03,614.74L198.54,606.56L197.10,604.14Z"/></svg><g id="leaders" aria-hidden="true"></g><g id="pins"></g><g id="compass" aria-hidden="true"><path d="M650 74V44m-5 6 5-6 5 6" stroke="var(--mut)" fill="none"/><text x="650" y="34" text-anchor="middle" class="map-label">N</text></g></svg></div><div class="map-controls" role="group" aria-label="Map view"><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">−</button><button id="reset-map" class="mono">Reset view</button></div><p class="map-help mono muted" id="map-instructions">Scroll to zoom. Drag to pan. Touch: use two fingers.<br>Pins spread for clarity; fine lines point to summits.</p><div class="map-legend mono muted" aria-label="Pin legend"><span class="key"><i></i>Not started</span><span class="key partial"><i></i>Partial</span><span class="key complete"><i></i>Complete</span></div></div><aside id="detail" class="detail" aria-labelledby="detail-name" tabindex="-1"><div class="detail-top"><span class="mono muted" id="detail-index">Peak 51 / 52</span><button class="close-detail" id="close-detail" aria-label="Close peak details">×</button></div><div id="detail-content"></div></aside></section><section class="progress-section" aria-labelledby="progress-title"><div class="section-top"><h2 id="progress-title">A little closer with every hike.</h2><span id="progress-percent" class="mono muted">0% complete</span></div><div class="strip" id="strip" role="group" aria-label="Progress in source list order"></div><div class="strip-endpoints mono muted"><span>01 / Sandwich Dome</span><span>52 / Mt. Percival</span></div><p class="progress-caption mono muted" id="progress-caption">No hikes logged yet. The first view is still ahead.</p></section><section class="list-section" aria-labelledby="list-title"><div class="section-top"><h2 id="list-title">The 52</h2><div class="list-tools"><label class="sr-only" for="search">Find a peak by name, range or town</label><input class="search" type="search" id="search" placeholder="Find a peak, range or town…"><span class="mono muted" id="list-count">52 peaks</span></div></div><div class="peak-list" id="peak-list"></div><p class="no-results muted" id="no-results" hidden>No matching peaks. Try another name, range or town.</p></section></main><div class="sheet-backdrop" id="backdrop" aria-hidden="true"></div><footer><div class="container"><p class="mono muted">List maintained by the <a href="https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html" target="_blank" rel="noopener">Over the Hill Hikers</a>. Peak data compiled from <a href="https://www.nhfamilyhikes.com/52WAV.php" target="_blank" rel="noopener">NH Family Hikes</a>.</p><p class="mono muted">A personal record, not a trail map. Distances and gain reflect logged hikes only.</p><details class="source-details mono muted"><summary>About the data &amp; this edition</summary><div id="source-notes"></div><p id="editing-note">This edition is read-only. Nolan can update the embedded hiking log through chat. No completed hikes or personal route statistics have been invented.</p></details></div></footer><p id="announcement" class="sr-only" role="status" aria-live="polite"></p><script type="application/json" id="data">{
-        "title": "Nolan's 52WAV Progression",
-        "edition": 2025,
-        "nextUp": [51, 52],
-        "seedNote": "Nolan confirmed Mt. Willard and Mt. Monadnock complete, with Mt. Morgan and Mt. Percival as the next outing. Morgan and Percival remain separate entries. Dates, routes, miles, elevation gain, notes and photos have not been supplied.",
-        "bundlePolicy": "The official 2025 list requires both Doubleheads for one entry, and Welch plus Dickey for one entry. Middle Sister, Eagle Crag and Owlshead are individual entries. Morgan/Percival and North/South Baldface remain separate entries, even when hiked together.",
-        "sources": [
-          "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-          "https://www.kenmacgray.org/52/peaks.shtml",
-          "https://www.peakbagger.com/list.aspx?lid=5170",
-          "https://www.nhfamilyhikes.com/52WAV.php"
-        ],
-        "entries": [
-          {
-            "id": 1,
-            "name": "Sandwich Dome",
-            "elevationFt": 3992,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Sandwich Dome",
-                "lat": 43.90037,
-                "lon": -71.49809,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=7004",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3992,
-                "secondSourceElevationFt": 3992.3,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=7004",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3992.3,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": -0.3,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Sandwich",
-            "town": "Waterville Valley",
-            "viewRating": 7,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=7004",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Nolan’s progress hiking New Hampshire’s 52 With a View, 2025 edition."
+    />
+    <title>Nolan's 52WAV Progression</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⛰️%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=JetBrains+Mono:wght@400&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root,
+      [data-theme="light"] {
+        color-scheme: light;
+        --bg: #e9e7e3;
+        --fg: #1a1a19;
+        --mut: #55534f;
+        --line: #c4c1ba;
+        --ph: #d7d4ce;
+        --acc: #ff4f00;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme]) {
+          color-scheme: dark;
+          --bg: #161615;
+          --fg: #eceae6;
+          --mut: #a29f98;
+          --line: #34332f;
+          --ph: #262523;
+          --acc: #ff5a1f;
+        }
+      }
+      [data-theme="dark"] {
+        color-scheme: dark;
+        --bg: #161615;
+        --fg: #eceae6;
+        --mut: #a29f98;
+        --line: #34332f;
+        --ph: #262523;
+        --acc: #ff5a1f;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      html {
+        background: var(--bg);
+        color: var(--fg);
+        font-variant-numeric: tabular-nums;
+        scroll-padding-top: 20px;
+      }
+      body {
+        margin: 0;
+        font:
+          400 16px/1.5 "Inter Tight",
+          system-ui,
+          sans-serif;
+      }
+      button,
+      input,
+      textarea {
+        font: inherit;
+        color: inherit;
+      }
+      button {
+        cursor: pointer;
+        background: 0 0;
+        border: 0;
+        border-radius: 0;
+      }
+      button:disabled {
+        cursor: default;
+        color: var(--mut);
+      }
+      [tabindex]:focus-visible,
+      a:focus-visible,
+      button:focus-visible,
+      input:focus-visible,
+      summary:focus-visible,
+      textarea:focus-visible {
+        outline: 2px solid var(--acc);
+        outline-offset: 3px;
+      }
+      ::selection {
+        background: var(--acc);
+        color: var(--bg);
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+        background: linear-gradient(var(--acc), var(--acc)) left bottom/0 2px
+          no-repeat;
+      }
+      a:hover {
+        background-size: 100% 2px;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+      h1 {
+        font-size: 28px;
+        line-height: 1.25;
+        font-weight: 500;
+        letter-spacing: -0.02em;
+      }
+      h2 {
+        font-size: 22px;
+        line-height: 1.25;
+        font-weight: 500;
+        letter-spacing: -0.02em;
+      }
+      h3 {
+        font-size: 16px;
+        font-weight: 500;
+      }
+      .container {
+        max-width: 1120px;
+        margin: auto;
+        padding: 0 40px;
+        min-width: 0;
+      }
+      .mono {
+        font:
+          400 11px/1.65 "JetBrains Mono",
+          ui-monospace,
+          monospace;
+        letter-spacing: 0;
+      }
+      .muted {
+        color: var(--mut);
+      }
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+      .skip {
+        position: fixed;
+        top: 8px;
+        left: 20px;
+        z-index: 20;
+        padding: 12px;
+        background: var(--bg);
+        transform: translateY(-160%);
+      }
+      .skip:focus {
+        transform: none;
+      }
+      header {
+        border-bottom: 1px solid var(--line);
+        padding-top: env(safe-area-inset-top);
+      }
+      .header-inner {
+        min-height: 88px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 24px;
+      }
+      .themes {
+        display: flex;
+        gap: 16px;
+        flex-shrink: 0;
+      }
+      .themes button {
+        padding: 0;
+        min-height: 44px;
+        position: relative;
+        color: var(--mut);
+      }
+      .themes button[aria-pressed="true"] {
+        color: var(--fg);
+      }
+      .themes button[aria-pressed="true"]:after {
+        content: "";
+        position: absolute;
+        bottom: 7px;
+        height: 2px;
+        background: var(--acc);
+        left: 0;
+        right: 0;
+      }
+      .intro {
+        padding: 40px 0 32px;
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        align-items: baseline;
+      }
+      .intro p {
+        font-size: 18px;
+      }
+      .edition {
+        white-space: nowrap;
+      }
+      .totals {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1.5fr;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        padding: 24px 0;
+        gap: 24px;
+      }
+      .total .number {
+        font-size: 28px;
+        line-height: 1.25;
+        font-weight: 500;
+      }
+      .denominator {
+        color: var(--mut);
+        font-size: 18px;
+      }
+      .next-total {
+        border-left: 1px solid var(--line);
+        padding-left: 28px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .next-label {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+      }
+      .dot {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: var(--acc);
+        display: inline-block;
+      }
+      .next-total button {
+        text-align: left;
+        padding: 4px 0;
+        font-weight: 500;
+      }
+      .explorer {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 308px;
+        min-height: 640px;
+        border-bottom: 1px solid var(--line);
+      }
+      .map-area {
+        min-width: 0;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+      }
+      .map-heading {
+        position: absolute;
+        top: 24px;
+        left: 0;
+        z-index: 1;
+        pointer-events: none;
+      }
+      .map-heading p + p {
+        margin-top: 4px;
+      }
+      .map-stage {
+        width: 100%;
+        height: 606px;
+        position: relative;
+        overflow: hidden;
+      }
+      .map-stage svg {
+        width: 100%;
+        height: 100%;
+        display: block;
+        touch-action: pan-y;
+        user-select: none;
+      }
+      .state {
+        fill: var(--ph);
+        fill-opacity: 0.32;
+        stroke: var(--mut);
+        stroke-width: 1;
+        vector-effect: non-scaling-stroke;
+      }
+      .grid-line {
+        stroke: var(--line);
+        stroke-width: 0.5;
+        stroke-dasharray: 2 6;
+      }
+      .map-label {
+        fill: var(--mut);
+        font:
+          10px "JetBrains Mono",
+          ui-monospace,
+          monospace;
+        letter-spacing: 1px;
+      }
+      .pin {
+        cursor: pointer;
+        outline: 0;
+      }
+      .pin .hit {
+        fill: transparent;
+        stroke: none;
+        r: 12;
+      }
+      .pin .outer {
+        stroke: var(--fg);
+        stroke-width: 1.2;
+        fill: var(--bg);
+      }
+      .pin.complete .outer {
+        fill: var(--acc);
+        stroke: var(--acc);
+      }
+      .pin .half {
+        fill: var(--acc);
+      }
+      .pin .next-ring {
+        fill: none;
+        stroke: var(--acc);
+        stroke-width: 1.2;
+      }
+      .pin .selected-ring {
+        fill: none;
+        stroke: var(--fg);
+        stroke-width: 1;
+        stroke-dasharray: 2 2;
+      }
+      .pin:focus-visible .outer,
+      .pin:hover .outer {
+        stroke: var(--acc);
+        stroke-width: 2.5;
+      }
+      .pin text {
+        font:
+          11px "JetBrains Mono",
+          ui-monospace,
+          monospace;
+        fill: var(--fg);
+        paint-order: stroke;
+        stroke: var(--bg);
+        stroke-width: 4;
+        stroke-linejoin: round;
+      }
+      .leader {
+        stroke: var(--mut);
+        stroke-width: 0.6;
+        opacity: 0.65;
+        pointer-events: none;
+      }
+      .anchor {
+        fill: var(--mut);
+        r: 1.3;
+      }
+      .map-controls {
+        position: absolute;
+        bottom: 100px;
+        left: 0;
+        display: flex;
+        border: 1px solid var(--line);
+        background: var(--bg);
+      }
+      .map-controls button {
+        min-width: 44px;
+        min-height: 44px;
+        padding: 0 14px;
+      }
+      .map-controls button + button {
+        border-left: 1px solid var(--line);
+      }
+      .map-controls svg {
+        width: 14px;
+        height: 14px;
+        vertical-align: middle;
+      }
+      .map-help {
+        position: absolute;
+        bottom: 52px;
+        left: 0;
+        max-width: calc(100% - 16px);
+        background: var(--bg);
+        pointer-events: none;
+      }
+      .map-legend {
+        display: flex;
+        gap: 20px;
+        padding: 0 2px 24px;
+        flex-wrap: wrap;
+      }
+      .key {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .key i {
+        display: inline-block;
+        width: 12px;
+        height: 12px;
+        background: var(--fg);
+        clip-path: polygon(50% 0, 100% 100%, 0 100%);
+        position: relative;
+      }
+      .key i:before {
+        content: "";
+        position: absolute;
+        inset: 3px 2px 1px;
+        background: var(--bg);
+        clip-path: polygon(50% 0, 100% 100%, 0 100%);
+      }
+      .key.complete i:before {
+        background: var(--acc);
+      }
+      .key.complete i {
+        background: var(--acc);
+      }
+      .key.partial i:after {
+        content: "";
+        position: absolute;
+        inset: 0 50% 0 0;
+        background: var(--acc);
+      }
+      .detail {
+        border-left: 1px solid var(--line);
+        padding: 24px 0 28px 28px;
+        min-width: 0;
+        align-self: stretch;
+      }
+      .detail-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 20px;
+      }
+      .close-detail {
+        display: none;
+        min-height: 44px;
+        min-width: 44px;
+        font-size: 22px;
+      }
+      .detail h2 {
+        margin-bottom: 10px;
+      }
+      .status {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 24px;
+      }
+      .status-mark {
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        border: 1px solid var(--fg);
+      }
+      .status-mark.complete {
+        background: var(--acc);
+        border-color: var(--acc);
+      }
+      .status-mark.partial {
+        background: var(--ph);
+        border-left: 4px solid var(--acc);
+      }
+      dl {
+        display: grid;
+        grid-template-columns: 82px minmax(0, 1fr);
+        gap: 10px;
+        margin: 0 0 24px;
+        font:
+          400 12px/1.65 "JetBrains Mono",
+          ui-monospace,
+          monospace;
+      }
+      dt {
+        color: var(--mut);
+      }
+      dd {
+        margin: 0;
+        overflow-wrap: anywhere;
+      }
+      .summits {
+        border-top: 1px solid var(--line);
+        padding-top: 20px;
+      }
+      .summits ul {
+        list-style: none;
+        padding: 0;
+        margin: 10px 0 20px;
+      }
+      .summits li {
+        padding: 8px 0;
+        display: flex;
+        gap: 10px;
+        align-items: flex-start;
+      }
+      .summits input {
+        accent-color: var(--acc);
+        margin: 5px 0 0;
+        width: 14px;
+        height: 14px;
+        flex: none;
+      }
+      .summit-date {
+        display: block;
+        color: var(--mut);
+        font-size: 11px;
+      }
+      .empty-log {
+        border-top: 1px solid var(--line);
+        padding-top: 20px;
+      }
+      .empty-log p {
+        margin-top: 8px;
+      }
+      .photo {
+        aspect-ratio: 4/3;
+        display: block;
+        width: 100%;
+        object-fit: cover;
+        background: var(--ph);
+        margin: 20px 0;
+      }
+      .photo-placeholder {
+        display: grid;
+        place-items: center;
+        color: var(--mut);
+        font:
+          11px "JetBrains Mono",
+          ui-monospace,
+          monospace;
+      }
+      .trip-note {
+        white-space: pre-wrap;
+        margin: 16px 0;
+        overflow-wrap: anywhere;
+      }
+      .source-link {
+        display: inline-block;
+        margin-top: 20px;
+        font:
+          11px/1.65 "JetBrains Mono",
+          ui-monospace,
+          monospace;
+      }
+      .data-note {
+        font-size: 11px;
+        margin-top: 12px;
+        color: var(--mut);
+      }
+      .progress-section {
+        padding: 56px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .section-top {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        align-items: baseline;
+        margin-bottom: 20px;
+      }
+      .section-top h2 {
+        font-size: 18px;
+      }
+      .strip {
+        display: grid;
+        grid-template-columns: repeat(26, minmax(0, 1fr));
+        gap: 8px;
+      }
+      .cell {
+        border: 1px solid var(--line);
+        aspect-ratio: 1;
+        min-width: 0;
+        padding: 0;
+        position: relative;
+      }
+      .cell[aria-pressed="true"] {
+        border-color: var(--fg);
+      }
+      .cell.next {
+        outline: 1px solid var(--acc);
+        outline-offset: 2px;
+      }
+      .cell.complete.visible {
+        background: var(--acc);
+        border-color: var(--acc);
+      }
+      .cell.partial.visible:before {
+        content: "";
+        position: absolute;
+        inset: 0 50% 0 0;
+        background: var(--acc);
+      }
+      .strip-endpoints {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 10px;
+      }
+      .progress-caption {
+        margin-top: 20px;
+      }
+      .list-section {
+        padding: 56px 0;
+      }
+      .list-tools {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+      }
+      .search {
+        background: 0 0;
+        border: 0;
+        border-bottom: 1px solid var(--line);
+        padding: 8px 0;
+        font:
+          12px/1.65 "JetBrains Mono",
+          ui-monospace,
+          monospace;
+        min-width: 0;
+        width: 220px;
+        min-height: 44px;
+      }
+      .search::placeholder {
+        color: var(--mut);
+      }
+      .peak-list {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 40px;
+      }
+      .peak-row {
+        display: grid;
+        grid-template-columns: 28px minmax(0, 1fr) auto;
+        gap: 12px;
+        align-items: center;
+        min-height: 52px;
+        padding: 10px 0;
+        border-bottom: 1px solid var(--line);
+        text-align: left;
+      }
+      .peak-row[aria-pressed="true"] .peak-name {
+        text-decoration: underline;
+        text-decoration-color: var(--acc);
+        text-underline-offset: 5px;
+      }
+      .peak-row:hover .peak-name {
+        color: var(--mut);
+      }
+      .peak-row .row-meta {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+      }
+      .row-complete {
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        background: var(--acc);
+      }
+      .row-partial {
+        width: 8px;
+        height: 8px;
+        border: 1px solid var(--fg);
+        border-left: 4px solid var(--acc);
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        padding: 28px 0 40px;
+      }
+      footer p + p {
+        margin-top: 8px;
+      }
+      .source-details {
+        margin-top: 24px;
+      }
+      .source-details summary {
+        cursor: pointer;
+        min-height: 44px;
+        padding: 8px 0;
+      }
+      .source-details p {
+        max-width: 76ch;
+        margin: 12px 0;
+      }
+      .source-details a {
+        overflow-wrap: anywhere;
+      }
+      .source-details ul {
+        padding-left: 20px;
+        max-width: 76ch;
+      }
+      .source-details li {
+        margin: 8px 0;
+      }
+      .sheet-backdrop {
+        display: none;
+      }
+      .no-results {
+        padding: 20px 0;
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        a {
+          transition: background-size 220ms;
+        }
+        .cell.complete.visible {
+          animation: fill-in 160ms both;
+          animation-delay: calc(var(--i) * 40ms);
+        }
+        @keyframes fill-in {
+          from {
+            background: 0 0;
+          }
+          to {
+            background: var(--acc);
+          }
+        }
+      }
+      @media (pointer: coarse) {
+        .pin .hit {
+          r: 22;
+        }
+        .cell {
+          min-height: 24px;
+        }
+        .strip {
+          gap: 14px;
+        }
+        .peak-row {
+          min-height: 56px;
+        }
+      }
+      @media (max-width: 850px) {
+        .pin text {
+          display: none;
+        }
+      }
+      @media (min-width: 600px) and (max-width: 850px) {
+        .header-inner {
+          align-items: flex-start;
+          padding-top: 24px;
+          padding-bottom: 16px;
+          flex-direction: column;
+          gap: 8px;
+        }
+        .explorer {
+          grid-template-columns: minmax(0, 1fr) 260px;
+        }
+        .detail {
+          padding-left: 20px;
+        }
+        .totals {
+          grid-template-columns: 1fr 1fr 1fr;
+        }
+        .next-total {
+          grid-column: 1/-1;
+          border-left: 0;
+          border-top: 1px solid var(--line);
+          padding: 16px 0 0;
+          flex-direction: row;
+          justify-content: space-between;
+          align-items: center;
+        }
+        .strip {
+          grid-template-columns: repeat(13, minmax(0, 1fr));
+        }
+        .map-heading {
+          max-width: 170px;
+        }
+        .map-help {
+          max-width: 160px;
+        }
+        .map-stage {
+          height: 620px;
+        }
+        .peak-list {
+          column-gap: 24px;
+        }
+      }
+      @media (max-width: 599px) {
+        .container {
+          padding: 0 20px;
+        }
+        h1 {
+          font-size: 22px;
+        }
+        .header-inner {
+          align-items: flex-start;
+          flex-direction: column;
+          padding-top: 20px;
+          padding-bottom: 10px;
+          gap: 8px;
+          min-height: 72px;
+        }
+        .themes {
+          gap: 20px;
+        }
+        .intro {
+          padding: 32px 0 24px;
+          display: block;
+        }
+        .intro p {
+          font-size: 16px;
+        }
+        .edition {
+          margin-top: 12px;
+          display: block;
+        }
+        .totals {
+          grid-template-columns: 1fr 1fr 1fr;
+          gap: 16px;
+          padding: 20px 0;
+        }
+        .total .number {
+          font-size: 28px;
+        }
+        .denominator {
+          font-size: 14px;
+        }
+        .next-total {
+          grid-column: 1/-1;
+          flex-direction: row;
+          align-items: center;
+          justify-content: space-between;
+          border-left: 0;
+          border-top: 1px solid var(--line);
+          padding: 16px 0 0;
+          gap: 12px;
+        }
+        .explorer {
+          display: block;
+          min-height: 0;
+        }
+        .map-stage {
+          height: 560px;
+        }
+        .map-heading {
+          top: 20px;
+          max-width: 150px;
+        }
+        .map-help {
+          bottom: 52px;
+          font-size: 10px;
+        }
+        .map-legend {
+          gap: 16px;
+          padding-bottom: 24px;
+          font-size: 10px;
+        }
+        .map-controls {
+          bottom: 116px;
+        }
+        .detail {
+          display: none;
+          position: fixed;
+          z-index: 11;
+          bottom: 0;
+          left: 0;
+          right: 0;
+          background: var(--bg);
+          border: 1px solid var(--line);
+          border-bottom: 0;
+          padding: 8px 20px max(24px, env(safe-area-inset-bottom));
+          max-height: 80dvh;
+          overflow-y: auto;
+          overscroll-behavior: contain;
+        }
+        .detail.sheet-open {
+          display: block;
+        }
+        .detail-top {
+          margin-bottom: 12px;
+          position: sticky;
+          top: -8px;
+          background: var(--bg);
+          z-index: 1;
+          min-height: 44px;
+        }
+        .close-detail {
+          display: block;
+        }
+        .sheet-backdrop.open {
+          display: block;
+          position: fixed;
+          inset: 0;
+          background: var(--bg);
+          opacity: 0.8;
+          z-index: 10;
+        }
+        .list-section,
+        .progress-section {
+          padding-top: 40px;
+          padding-bottom: 40px;
+        }
+        .strip {
+          grid-template-columns: repeat(13, minmax(0, 1fr));
+          gap: 8px;
+        }
+        .cell {
+          min-height: 0;
+        }
+        .list-tools {
+          width: 100%;
+          justify-content: space-between;
+          gap: 12px;
+        }
+        .list-section .section-top {
+          flex-wrap: wrap;
+          gap: 12px;
+        }
+        .search {
+          width: 100%;
+        }
+        .peak-list {
+          grid-template-columns: 1fr;
+        }
+        .peak-row {
+          min-height: 52px;
+        }
+        .section-top h2 {
+          font-size: 18px;
+        }
+        .section-top {
+          gap: 12px;
+        }
+        .strip-endpoints {
+          font-size: 10px;
+        }
+        footer {
+          padding-bottom: 32px;
+        }
+      }
+    </style>
+    <script>
+      try {
+        const t = localStorage.getItem("52wav-theme");
+        ("light" !== t && "dark" !== t) ||
+          (document.documentElement.dataset.theme = t);
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <a href="#main" class="skip">Skip to the map</a>
+    <header>
+      <div class="container header-inner">
+        <h1>Nolan's 52WAV Progression</h1>
+        <nav class="themes mono" aria-label="Color theme">
+          <button data-theme-choice="system" aria-pressed="true">System</button
+          ><button data-theme-choice="light" aria-pressed="false">Light</button
+          ><button data-theme-choice="dark" aria-pressed="false">Dark</button>
+        </nav>
+      </div>
+    </header>
+    <p id="data-status" class="container mono" role="status">
+      Loading hiking log…
+    </p>
+    <main class="container" id="main" tabindex="-1" hidden>
+      <div class="intro">
+        <p>The New Hampshire 52 With a View list.</p>
+        <span class="edition mono muted"
+          >2025 edition / a personal hiking log</span
+        >
+      </div>
+      <section class="totals" aria-label="Hiking totals">
+        <div class="total">
+          <p class="mono muted">Peaks complete</p>
+          <p class="number">
+            <span id="complete-total">0</span
+            ><span class="denominator"> / 52</span>
+          </p>
+        </div>
+        <div class="total">
+          <p class="mono muted">Miles hiked</p>
+          <p class="number" id="miles-total">0.0</p>
+        </div>
+        <div class="total">
+          <p class="mono muted">Elevation gain · ft</p>
+          <p class="number" id="gain-total">0</p>
+        </div>
+        <div class="next-total">
+          <span class="next-label mono muted"
+            ><i class="dot" aria-hidden="true"></i>Next up</span
+          ><button id="next-button">Mt. Morgan &amp; Mt. Percival</button>
+        </div>
+      </section>
+      <section class="explorer" aria-label="Explore the 52 peaks">
+        <div class="map-area">
+          <div class="map-heading mono">
+            <p>New Hampshire</p>
+            <p class="muted">52 entries / under 4,000 ft</p>
+          </div>
+          <div class="map-stage">
+            <svg
+              id="map"
+              viewBox="0 0 700 680"
+              preserveAspectRatio="none"
+              role="group"
+              aria-label="Interactive map of New Hampshire’s 52 With a View peaks"
+              aria-describedby="map-instructions"
+            >
+              <defs>
+                <clipPath id="half-pin">
+                  <rect x="-8" y="-10" width="8" height="18" />
+                </clipPath>
+              </defs>
+              <svg
+                id="geography"
+                viewBox="0 0 700 680"
+                preserveAspectRatio="xMidYMid meet"
+              >
+                <path
+                  class="state"
+                  id="state-outline"
+                  d="M519.17,576.82L520.24,576.99L519.68,577.66L519.17,576.82ZM517.55,578.51L518.27,578.95L517.55,578.51ZM517.37,577.02L517.97,576.93L517.37,577.02ZM197.10,604.14L197.83,597.11L201.16,594.66L201.58,591.25L202.54,590.37L202.05,584.31L200.86,582.82L201.26,581.71L209.64,577.52L210.94,577.95L212.97,575.56L212.35,574.10L212.75,572.47L215.94,570.43L212.84,566.18L213.20,562.85L212.02,560.22L217.19,553.82L216.05,549.61L217.70,547.02L217.73,545.48L216.07,543.16L216.41,541.93L214.57,541.24L213.71,539.13L214.60,538.03L214.48,533.93L215.99,532.26L214.85,529.45L216.94,527.19L216.48,523.61L217.61,520.45L216.78,516.16L220.64,512.10L223.95,502.94L221.48,498.83L224.84,493.28L220.98,492.00L220.55,488.96L222.57,485.57L224.77,472.53L224.44,468.98L226.23,466.18L226.37,463.25L223.44,458.84L224.16,455.77L226.46,452.81L226.50,445.60L235.07,439.62L234.09,435.56L235.28,433.08L234.97,431.98L237.46,430.38L237.47,427.45L239.08,424.51L238.95,418.83L239.87,416.42L244.49,410.45L250.73,407.69L253.40,403.34L255.55,402.15L255.48,399.19L259.17,394.00L258.23,391.11L259.35,388.31L258.41,383.45L259.25,381.38L261.73,380.60L260.93,377.26L263.17,376.37L264.48,373.43L269.61,369.49L269.91,363.67L271.96,362.92L273.15,361.18L272.92,359.90L274.43,359.40L270.56,358.77L270.98,354.69L270.18,353.01L272.28,351.33L272.59,348.53L274.65,349.62L273.79,346.98L275.84,347.05L277.18,344.54L276.60,342.26L279.23,340.94L278.38,339.03L280.09,338.97L281.48,336.62L280.89,334.92L284.31,334.52L282.11,332.47L284.01,331.97L284.47,329.86L282.95,329.06L281.58,330.48L280.45,327.51L280.91,325.42L283.47,324.24L284.05,322.96L282.65,321.52L282.49,318.59L283.14,317.39L280.80,314.86L278.62,310.05L281.65,299.33L279.68,295.29L279.88,292.60L278.46,292.79L278.74,290.81L279.83,288.83L284.17,285.26L284.15,281.30L288.96,280.50L291.54,279.25L292.73,277.55L300.32,277.93L304.64,275.15L310.77,277.74L320.42,273.80L320.41,267.77L322.75,267.26L322.22,265.58L323.81,263.96L326.35,263.84L329.11,262.25L332.38,263.49L333.32,261.72L339.04,260.76L342.27,257.79L343.22,257.89L342.84,256.25L346.09,254.68L347.28,250.49L349.53,249.63L348.14,247.93L350.56,245.34L351.76,245.44L350.21,246.76L351.53,247.46L353.04,244.91L356.11,244.82L357.02,241.57L358.34,241.79L358.03,240.32L359.86,241.22L356.95,237.03L358.83,236.66L360.65,233.39L356.48,229.95L356.64,228.40L358.05,227.32L362.80,227.62L363.00,226.34L364.68,226.10L363.56,223.91L364.88,224.68L366.72,222.64L365.95,222.32L366.25,221.22L364.73,221.60L364.95,220.38L363.40,221.15L364.25,219.60L362.27,219.45L363.66,218.57L363.61,214.21L364.97,214.71L363.08,213.54L364.76,213.12L362.10,211.74L362.99,210.73L362.17,208.28L359.52,208.58L360.23,207.74L358.10,206.66L358.16,204.30L359.08,203.70L356.65,202.72L356.34,199.61L356.97,198.47L355.92,198.08L355.98,196.48L352.89,192.86L353.17,191.58L351.64,191.41L351.83,188.39L350.71,186.26L353.23,185.41L357.25,179.61L359.37,179.16L360.76,177.27L361.20,174.16L359.84,172.46L360.41,171.26L362.25,170.68L364.12,167.67L363.36,164.99L364.57,163.77L364.34,162.28L367.83,159.63L372.42,152.82L373.44,152.85L373.70,151.25L372.61,151.34L368.77,145.16L369.61,145.28L370.12,144.09L369.45,142.77L369.90,139.70L368.72,139.73L369.45,138.87L368.76,139.09L365.74,135.08L367.16,133.77L366.59,132.99L368.48,131.38L371.89,129.99L374.31,131.55L375.83,131.29L376.47,129.78L378.48,128.80L372.42,128.86L374.08,122.19L372.45,121.88L371.75,120.48L372.98,119.75L372.95,116.27L374.41,116.21L375.79,113.42L377.86,113.30L378.44,111.33L381.02,108.81L380.84,107.61L384.41,104.55L384.63,102.46L383.02,100.49L384.76,98.08L386.73,91.12L389.56,87.02L388.66,84.42L386.62,83.84L382.00,79.50L385.82,80.60L388.76,78.43L391.70,80.46L393.07,77.92L396.30,76.07L395.31,73.19L395.73,72.44L399.76,71.73L400.53,70.21L404.30,68.61L405.62,66.56L408.39,65.26L409.00,66.86L411.62,67.24L412.53,71.86L415.01,72.81L417.23,76.86L422.69,75.86L425.57,79.03L428.57,76.73L431.05,79.16L433.70,77.81L436.36,71.40L437.78,70.51L438.06,69.65L437.22,69.19L438.14,66.98L439.37,65.38L441.67,64.60L450.45,207.60L454.15,294.86L457.41,397.46L460.13,446.34L462.70,448.30L463.76,450.57L463.32,452.87L461.88,452.77L461.65,453.71L463.23,456.83L463.11,459.64L460.65,464.84L460.92,466.03L459.88,466.77L462.00,468.47L461.09,472.70L462.05,475.37L457.79,480.66L458.49,484.29L457.65,486.11L461.04,496.17L463.40,498.48L466.77,497.71L467.09,499.29L470.21,501.44L470.13,503.98L471.82,504.73L471.20,507.63L472.81,507.53L472.33,508.54L474.44,509.59L475.24,511.85L478.30,513.48L479.14,515.42L481.61,515.85L482.38,518.36L485.83,519.46L487.19,522.40L485.99,524.59L485.59,529.33L484.10,530.73L484.90,533.39L483.19,539.49L484.14,543.40L492.27,550.70L494.38,551.41L496.04,554.20L499.08,555.56L504.32,555.23L504.77,558.69L503.49,559.05L503.39,562.18L502.26,564.68L500.35,566.21L499.70,568.87L498.13,570.03L497.11,573.63L495.20,574.73L493.49,580.31L489.80,585.02L489.03,588.46L489.67,589.81L487.35,590.99L485.93,599.90L480.73,602.39L474.50,597.63L469.73,596.75L467.09,597.19L461.16,600.62L450.42,602.80L447.71,606.10L444.94,614.42L433.60,611.09L428.11,613.89L424.71,617.85L425.42,629.53L418.43,627.53L414.85,628.43L411.13,632.10L406.76,638.46L213.49,631.89L211.07,627.70L210.32,624.33L208.07,621.86L206.94,621.76L205.27,623.63L203.93,623.29L205.13,620.22L200.03,614.74L198.54,606.56L197.10,604.14Z"
+                />
+              </svg>
+              <g id="leaders" aria-hidden="true"></g>
+              <g id="pins"></g>
+              <g id="compass" aria-hidden="true">
+                <path
+                  d="M650 74V44m-5 6 5-6 5 6"
+                  stroke="var(--mut)"
+                  fill="none"
+                />
+                <text x="650" y="34" text-anchor="middle" class="map-label">
+                  N
+                </text>
+              </g>
+            </svg>
+          </div>
+          <div class="map-controls" role="group" aria-label="Map view">
+            <button id="zoom-in" aria-label="Zoom in">+</button
+            ><button id="zoom-out" aria-label="Zoom out">−</button
+            ><button id="reset-map" class="mono">Reset view</button>
+          </div>
+          <p class="map-help mono muted" id="map-instructions">
+            Scroll to zoom. Drag to pan. Touch: use two fingers.<br />Pins
+            spread for clarity; fine lines point to summits.
+          </p>
+          <div class="map-legend mono muted" aria-label="Pin legend">
+            <span class="key"><i></i>Not started</span
+            ><span class="key partial"><i></i>Partial</span
+            ><span class="key complete"><i></i>Complete</span>
+          </div>
+        </div>
+        <aside
+          id="detail"
+          class="detail"
+          aria-labelledby="detail-name"
+          tabindex="-1"
+        >
+          <div class="detail-top">
+            <span class="mono muted" id="detail-index">Peak 51 / 52</span
+            ><button
+              class="close-detail"
+              id="close-detail"
+              aria-label="Close peak details"
+            >
+              ×
+            </button>
+          </div>
+          <div id="detail-content"></div>
+        </aside>
+      </section>
+      <section class="progress-section" aria-labelledby="progress-title">
+        <div class="section-top">
+          <h2 id="progress-title">A little closer with every hike.</h2>
+          <span id="progress-percent" class="mono muted">0% complete</span>
+        </div>
+        <div
+          class="strip"
+          id="strip"
+          role="group"
+          aria-label="Progress in source list order"
+        ></div>
+        <div class="strip-endpoints mono muted">
+          <span>01 / Sandwich Dome</span><span>52 / Mt. Percival</span>
+        </div>
+        <p class="progress-caption mono muted" id="progress-caption">
+          No hikes logged yet. The first view is still ahead.
+        </p>
+      </section>
+      <section class="list-section" aria-labelledby="list-title">
+        <div class="section-top">
+          <h2 id="list-title">The 52</h2>
+          <div class="list-tools">
+            <label class="sr-only" for="search"
+              >Find a peak by name, range or town</label
+            ><input
+              class="search"
+              type="search"
+              id="search"
+              placeholder="Find a peak, range or town…"
+            /><span class="mono muted" id="list-count">52 peaks</span>
+          </div>
+        </div>
+        <div class="peak-list" id="peak-list"></div>
+        <p class="no-results muted" id="no-results" hidden>
+          No matching peaks. Try another name, range or town.
+        </p>
+      </section>
+    </main>
+    <div class="sheet-backdrop" id="backdrop" aria-hidden="true"></div>
+    <footer>
+      <div class="container">
+        <p class="mono muted">
+          List maintained by the
+          <a
+            href="https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html"
+            target="_blank"
+            rel="noopener"
+            >Over the Hill Hikers</a
+          >. Peak data compiled from
+          <a
+            href="https://www.nhfamilyhikes.com/52WAV.php"
+            target="_blank"
+            rel="noopener"
+            >NH Family Hikes</a
+          >.
+        </p>
+        <p class="mono muted">
+          A personal record, not a trail map. Distances and gain reflect logged
+          hikes only.
+        </p>
+        <p class="mono"><a href="admin/">Owner portal</a></p>
+        <details class="source-details mono muted">
+          <summary>About the data &amp; this edition</summary>
+          <div id="source-notes"></div>
+          <p id="editing-note">
+            Nolan updates this record through the owner portal. Visitors can
+            explore the tracker, but only the repository owner can save changes.
+          </p>
+        </details>
+      </div>
+    </footer>
+    <p id="announcement" class="sr-only" role="status" aria-live="polite"></p>
+    <script>
+      async function loadTracker() {
+        // The temporary fallback reads the main repository, not a separate log.
+        const dataUrl = location.pathname.startsWith("/52wav-preview/")
+          ? "https://raw.githubusercontent.com/nclan1/52wav-progress/main/data.json?" +
+            Math.floor(Date.now() / 60000)
+          : "data.json";
+        const response = await fetch(dataUrl, { cache: "no-store" });
+        if (!response.ok) throw new Error("Hiking log could not be loaded.");
+        const e = await response.json(),
+          t = (e) => document.getElementById(e),
+          n = "http://www.w3.org/2000/svg",
+          o = new Intl.NumberFormat("en-US"),
+          a = (e) =>
+            String(e ?? "").replace(
+              /[&<>"']/g,
+              (e) =>
+                ({
+                  "&": "&amp;",
+                  "<": "&lt;",
+                  ">": "&gt;",
+                  '"': "&quot;",
+                  "'": "&#39;",
+                })[e],
+            ),
+          i = (e) => {
+            const t = e.summits.filter((e) => e.done).length;
+            return t === e.summits.length
+              ? "complete"
+              : t
+                ? "partial"
+                : "not-started";
           },
-          {
-            "id": 2,
-            "name": "Mt. Webster",
-            "elevationFt": 3910,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
+          r = (e) =>
+            ({
+              complete: "Complete",
+              partial: "Partially complete",
+              "not-started": "Not started",
+            })[i(e)],
+          l = { id: e.nextUp[0] ?? e.entries[0].id, trigger: null },
+          s = matchMedia("(max-width:599px)"),
+          c = (e) =>
+            e
+              ? new Date(e + "T12:00:00").toLocaleDateString("en-US", {
+                  month: "short",
+                  day: "numeric",
+                  year: "numeric",
+                })
+              : "Date not logged",
+          d = e.entries.filter((e) => "complete" === i(e)).length;
+        ((t("complete-total").textContent = d),
+          (t("miles-total").textContent = e.entries
+            .reduce((e, t) => e + (Number(t.log.miles) || 0), 0)
+            .toFixed(1)),
+          (t("gain-total").textContent = o.format(
+            e.entries.reduce((e, t) => e + (Number(t.log.gainFt) || 0), 0),
+          )),
+          (t("progress-percent").textContent =
+            Math.round((d / e.entries.length) * 100) + "% complete"));
+        const m = e.nextUp
+          .map((t) => e.entries.find((e) => e.id === t).name)
+          .join(" & ");
+        function setTheme(e) {
+          ("system" === e
+            ? delete document.documentElement.dataset.theme
+            : (document.documentElement.dataset.theme = e),
+            document
+              .querySelectorAll("[data-theme-choice]")
+              .forEach((t) =>
+                t.setAttribute("aria-pressed", t.dataset.themeChoice === e),
+              ));
+          try {
+            "system" === e
+              ? localStorage.removeItem("52wav-theme")
+              : localStorage.setItem("52wav-theme", e);
+          } catch {}
+        }
+        ((t("next-button").textContent = m || "No outing selected"),
+          (t("next-button").disabled = !e.nextUp.length),
+          e.entries.some((e) => e.summits.some((e) => e.done)) &&
+            (t("progress-caption").textContent =
+              `${d} of 52 entries complete. Bundles count when every summit is checked.`),
+          setTheme(document.documentElement.dataset.theme || "system"),
+          document
+            .querySelectorAll("[data-theme-choice]")
+            .forEach((e) =>
+              e.addEventListener("click", () =>
+                setTheme(e.dataset.themeChoice),
+              ),
+            ));
+        const p = t("map"),
+          u = t("geography"),
+          h = t("pins"),
+          g = t("leaders");
+        function project(e, t) {
+          return { x: 190 + 166 * (e + 72.6), y: 640 - 220 * (t - 42.69) };
+        }
+        const y = { x: 0, y: 0, w: 700, h: 680 },
+          f = { w: 700, h: 680 },
+          w = t("state-outline"),
+          x = Array.from({ length: 240 }, (e, t) =>
+            w.getPointAtLength((w.getTotalLength() * t) / 239),
+          ),
+          v = [];
+        function element(e, t, o) {
+          const a = document.createElementNS(n, e);
+          for (const [e, n] of Object.entries(t)) a.setAttribute(e, n);
+          return (o && o.append(a), a);
+        }
+        for (const E of e.entries) {
+          const A = E.summits[0],
+            L = project(A.lon, A.lat),
+            M = element("line", { class: "leader" }, g),
+            C = element("circle", { class: "anchor" }, g),
+            N = element(
+              "g",
               {
-                "name": "Mt. Webster",
-                "lat": 44.19464,
-                "lon": -71.38846,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=6968",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3910,
-                "secondSourceElevationFt": 3909.7,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=6968",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3909.7,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.3,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Presidential",
-            "town": "Beans Grant",
-            "viewRating": 9,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6968",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 3,
-            "name": "Bald Peak",
-            "elevationFt": 2465,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Bald Peak (Easton)",
-                "lat": 44.14801,
-                "lon": -71.751787,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=25448",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2465,
-                "secondSourceElevationFt": 2460.0,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=25448",
-                "secondSourceElevationRangeFt": [2460, 2500],
-                "secondSourceElevationQualifier": "lower bound of closed contour",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2460.0,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 5.0,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Kinsman",
-            "town": "Easton",
-            "rangeSource": "https://www.peakbagger.com/peak.aspx?pid=25448",
-            "townSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "replacesUserEntry": "Mt. Starr King",
-            "nameNotes": "Official Bald Peak, Easton, on the trail to the Kinsmans; not Bald Mountain or another Bald Peak.",
-            "secondSourceElevationRangeFt": [2460, 2500],
-            "secondSourceElevationQualifier": "lower bound of closed contour, not exact point elevation",
-            "secondSourceElevationDatum": "NAVD88",
-            "viewRating": null,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=25448",
-            "viewRatingSource": null,
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            },
-            "ratingNote": "No verified summit-view rating in the supplied source. A hike rating is not a view rating."
-          },
-          {
-            "id": 4,
-            "name": "The Horn",
-            "elevationFt": 3900,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "The Horn",
-                "lat": 44.518,
-                "lon": -71.4002,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=6875",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3900,
-                "secondSourceElevationFt": 3900.1,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=6875",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3900.1,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": -0.1,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Pilot",
-            "town": "Kilkenny",
-            "viewRating": 8,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6875",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 5,
-            "name": "Shelburne Moriah Mountain",
-            "elevationFt": 3743,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Shelburne Moriah Mountain",
-                "lat": 44.35323,
-                "lon": -71.09887,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=18304",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3743,
-                "secondSourceElevationFt": 3743.0,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=18304",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3743.0,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.0,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Carter",
-            "town": "Shelburne",
-            "viewRating": 9,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=18304",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 6,
-            "name": "Sugarloaf (Stratford)",
-            "elevationFt": 3703,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Sugarloaf (Stratford)",
-                "lat": 44.74417,
-                "lon": -71.46789,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=18307",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3703,
-                "secondSourceElevationFt": 3702.4,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=18307",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3702.4,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.6,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Western Nash Stream",
-            "town": "Stratford",
-            "viewRating": 8,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=18307",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 7,
-            "name": "North Baldface",
-            "elevationFt": 3597,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "North Baldface",
-                "lat": 44.24293,
-                "lon": -71.08691,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=6987",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3597,
-                "secondSourceElevationFt": 3597.4,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=6987",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3597.4,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": -0.4,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Baldface",
-            "town": "Beans Purchase",
-            "viewRating": 10,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6987",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 8,
-            "name": "Mt. Success",
-            "elevationFt": 3592,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Success",
-                "lat": 44.47153,
-                "lon": -71.03923,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=6890",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3592,
-                "secondSourceElevationFt": 3591.6,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=6890",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3591.6,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.4,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Mahoosuc",
-            "town": "Success",
-            "viewRating": 8,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6890",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 9,
-            "name": "Owlshead (Carroll)",
-            "elevationFt": 3258,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Owlshead (Carroll)",
-                "lat": 44.33861,
-                "lon": -71.49232,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12480",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3258,
-                "secondSourceElevationFt": 3257.3,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12480",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3257.3,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.7,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Cherry-Dartmouth",
-            "town": "Carroll",
-            "rangeSource": "https://www.peakbagger.com/peak.aspx?pid=12480",
-            "townSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "replacesUserEntry": "Cherry Mountain",
-            "nameNotes": "Official Owlshead (Carroll); Peakbagger Cherry Mountain - Owlshead. Not the 4000-footer Owl's Head in the Pemigewasset Wilderness. Mount Martha is not part of this 2025 entry.",
-            "viewRating": 8,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12480",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 10,
-            "name": "South Baldface",
-            "elevationFt": 3576,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "South Baldface",
-                "lat": 44.23095,
-                "lon": -71.07781,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12442",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3576,
-                "secondSourceElevationFt": 3575.6,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12442",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3575.6,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.4,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Baldface",
-            "town": "Chatham",
-            "viewRating": 10,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12442",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 11,
-            "name": "Mt. Chocorua",
-            "elevationFt": 3490,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Chocorua",
-                "lat": 43.95435,
-                "lon": -71.2733,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=7005",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3490,
-                "secondSourceElevationFt": 3490.4,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=7005",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3490.4,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": -0.4,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Sandwich",
-            "town": "Albany",
-            "viewRating": 10,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=7005",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 12,
-            "name": "Stairs Mountain",
-            "elevationFt": 3469,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Stairs Mountain",
-                "lat": 44.15553,
-                "lon": -71.31933,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12612",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3469,
-                "secondSourceElevationFt": 3469.0,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12612",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3469.0,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.0,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Presidential",
-            "town": "Sargents Purchase",
-            "viewRating": 7,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12612",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 13,
-            "name": "Jennings Peak",
-            "elevationFt": 3493,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Jennings Peak",
-                "lat": 43.91105,
-                "lon": -71.5106,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12517",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3493,
-                "secondSourceElevationFt": 3492.7,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12517",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3492.7,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.3,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Sandwich",
-            "town": "Waterville Valley",
-            "viewRating": 7,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12517",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 14,
-            "name": "Mt. Avalon",
-            "elevationFt": 3461,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Avalon",
-                "lat": 44.206418,
-                "lon": -71.427128,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=6928",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3461,
-                "secondSourceElevationFt": 3440.0,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=6928",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3440.0,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 21.0,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "elevationNotes": "Official 2025 page gives 3461 ft; Peakbagger gives 3440 ft. Use official height for display, retain disagreement.",
-            "range": "Willey",
-            "town": "Bethlehem",
-            "viewRating": 6,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6928",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 15,
-            "name": "North Percy Peak",
-            "elevationFt": 3415,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "North Percy Peak",
-                "lat": 44.66308,
-                "lon": -71.43513,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=18308",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3415,
-                "secondSourceElevationFt": 3414.7,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=18308",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3414.7,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.3,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Eastern Nash Stream",
-            "town": "Stratford",
-            "viewRating": 7,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=18308",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 16,
-            "name": "Mt. Resolution",
-            "elevationFt": 3426,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Resolution - Southwest Summit (52WAV ledges)",
-                "lat": 44.145985,
-                "lon": -71.315861,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=136676",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3426,
-                "secondSourceElevationFt": 3400.0,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=136676",
-                "secondSourceElevationRangeFt": [3400, 3440],
-                "secondSourceElevationQualifier": "lower bound of closed contour",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3400.0,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 26.0,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "secondSourceElevationRangeFt": [3400, 3440],
-            "secondSourceElevationQualifier": "lower bound of closed contour, not exact point elevation",
-            "secondSourceElevationDatum": "NGVD29",
-            "nameNotes": "Use the southwest/south summit ledges, not the difficult true summit. Peakbagger explicitly says 52WAV hikers need only reach these ledges (pid=136676).",
-            "range": "Presidential",
-            "town": "Sargents Purchase",
-            "viewRating": 8,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=136676",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            },
-            "bundleNote": "The trail’s southern outlook is the hiking destination; official listed mountain elevation and outlook elevation differ."
-          },
-          {
-            "id": 17,
-            "name": "Magalloway Mountain",
-            "elevationFt": 3385,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Magalloway Mountain",
-                "lat": 45.0634,
-                "lon": -71.16241,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12524",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3385,
-                "secondSourceElevationFt": 3384.7,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12524",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3384.7,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.3,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Northern Lakes",
-            "town": "Pittsburg",
-            "viewRating": 9,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12524",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 18,
-            "name": "Mt. Tremont",
-            "elevationFt": 3384,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Tremont",
-                "lat": 44.05334,
-                "lon": -71.35696,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12565",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3384,
-                "secondSourceElevationFt": 3384.0,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12565",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3384.0,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.0,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Moat",
-            "town": "Bartlett",
-            "viewRating": 9,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12565",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 19,
-            "name": "Middle Sister",
-            "elevationFt": 3340,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Middle Sister",
-                "lat": 43.96473,
-                "lon": -71.27012,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12621",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3340,
-                "secondSourceElevationFt": 3337.9,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12621",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3337.9,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 2.1,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "nameNotes": "Middle Sister alone. The official 2025 list names Middle Sister and does not mark it as a combined entry. Peakbagger names the same point Three Sisters - Middle Sister. Do not add First or Third Sister as required summits.",
-            "elevationNotes": "Official page gives 3340 ft; Peakbagger lidar gives 3337.9 ft. Preserve official displayed value.",
-            "range": "Sandwich",
-            "town": "Albany",
-            "viewRating": 10,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12621",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            },
-            "bundleNote": "Middle Sister is the listed summit; all three sisters are not required."
-          },
-          {
-            "id": 20,
-            "name": "Mt. Kearsarge North",
-            "elevationFt": 3269,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Kearsarge North",
-                "lat": 44.10581,
-                "lon": -71.09412,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=6988",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3269,
-                "secondSourceElevationFt": 3269.4,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=6988",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3269.4,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": -0.4,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Kearsarge North Area",
-            "town": "Chatham",
-            "viewRating": 10,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6988",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 21,
-            "name": "Smarts Mountain",
-            "elevationFt": 3238,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Smarts Mountain",
-                "lat": 43.82551,
-                "lon": -72.03806,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=6734",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3238,
-                "secondSourceElevationFt": 3237.7,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=6734",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3237.7,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.3,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Middle Connecticut River",
-            "town": "Lyme",
-            "viewRating": 7,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6734",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 22,
-            "name": "Mt. Paugus (South Peak)",
-            "elevationFt": 3100,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Paugus (South Peak)",
-                "lat": 43.9463,
-                "lon": -71.328049,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=32002",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3100,
-                "secondSourceElevationFt": 3080.0,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=32002",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3080.0,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 20.0,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "nameNotes": "Official Mt. Paugus (South Peak); mapped to the ledgy south knob, not the wooded main summit (pid=18300).",
-            "elevationNotes": "Official page gives south peak as 3100 ft; Peakbagger gives 3080 ft NGVD29. This is the south knob; original user 3198 ft refers to the main mountain.",
-            "range": "Sandwich",
-            "town": "Albany",
-            "viewRating": 7,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=32002",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            },
-            "bundleNote": "The listed destination is the south peak/outlook, not the higher wooded summit."
-          },
-          {
-            "id": 23,
-            "name": "North Moat Mountain",
-            "elevationFt": 3203,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "North Moat Mountain",
-                "lat": 44.04314,
-                "lon": -71.21461,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=6946",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3203,
-                "secondSourceElevationFt": 3202.2,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=6946",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3202.2,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.8,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Moat",
-            "town": "Bartlett",
-            "viewRating": 10,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6946",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 24,
-            "name": "Imp Face",
-            "elevationFt": 3165,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Imp Face",
-                "lat": 44.321627,
-                "lon": -71.18815,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12515",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3165,
-                "secondSourceElevationFt": 3165.0,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12515",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3165.0,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.0,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Carter",
-            "town": "Beans Purchase",
-            "viewRating": 8,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12515",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 25,
-            "name": "Mt. Monadnock",
-            "elevationFt": 3170,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Monadnock",
-                "lat": 42.86141,
-                "lon": -72.10807,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=6744",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3170,
-                "secondSourceElevationFt": 3170.0,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=6744",
-                "done": true,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3170.0,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.0,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Monadnock Area",
-            "town": "Jaffrey",
-            "viewRating": 7,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6744",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 26,
-            "name": "Mt. Cardigan",
-            "elevationFt": 3149,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Cardigan",
-                "lat": 43.64955,
-                "lon": -71.91418,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=6736",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3149,
-                "secondSourceElevationFt": 3148.7,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=6736",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3148.7,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.3,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Cardigan Area",
-            "town": "Orange",
-            "viewRating": 9,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6736",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 27,
-            "name": "Mt. Crawford",
-            "elevationFt": 3128,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Crawford",
-                "lat": 44.13663,
-                "lon": -71.33242,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12533",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3128,
-                "secondSourceElevationFt": 3127.6,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12533",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3127.6,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.4,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Presidential",
-            "town": "Hadleys Purchase",
-            "viewRating": 9,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12533",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 28,
-            "name": "North & South Doublehead",
-            "elevationFt": 3051,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "North Doublehead",
-                "lat": 44.16783,
-                "lon": -71.13005,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12573",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3051,
-                "secondSourceElevationFt": 3050.6,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12573",
-                "done": false,
-                "date": null
+                class: "pin " + i(E),
+                role: "button",
+                tabindex: "0",
+                "aria-label": `${E.name}, ${o.format(E.elevationFt)} feet, ${r(E)}${e.nextUp.includes(E.id) ? ", next up" : ""}`,
+                "data-id": E.id,
               },
-              {
-                "name": "South Doublehead",
-                "lat": 44.16081,
-                "lon": -71.13074,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12604",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2939,
-                "secondSourceElevationFt": 2939.2,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12604",
-                "done": false,
-                "date": null
+              h,
+            );
+          ((element("title", {}, N).textContent = E.name),
+            element("circle", { class: "hit", r: 12 }, N),
+            e.nextUp.includes(E.id) &&
+              element(
+                "path",
+                { class: "next-ring", d: "M0 -12 11 8H-11Z" },
+                N,
+              ));
+          const F = element(
+            "path",
+            { class: "selected-ring", d: "M0 -17 15 11H-15Z", hidden: "" },
+            N,
+          );
+          (element("path", { class: "outer", d: "M0 -7 6 4H-6Z" }, N),
+            "partial" === i(E) &&
+              element(
+                "path",
+                {
+                  class: "half",
+                  d: "M0 -7 6 4H-6Z",
+                  "clip-path": "url(#half-pin)",
+                },
+                N,
+              ),
+            E.id === e.nextUp[0] &&
+              (element("text", { x: 16, y: 4 }, N).textContent = "Next up"),
+            N.addEventListener("click", (e) => {
+              performance.now() < k || select(E.id, e.currentTarget, !0);
+            }),
+            N.addEventListener("keydown", (e) => {
+              if (
+                (("Enter" !== e.key && " " !== e.key) ||
+                  (e.preventDefault(), select(E.id, N, !0)),
+                "ArrowRight" === e.key ||
+                  "ArrowDown" === e.key ||
+                  "ArrowLeft" === e.key ||
+                  "ArrowUp" === e.key)
+              ) {
+                e.preventDefault();
+                const t =
+                  "ArrowRight" === e.key || "ArrowDown" === e.key ? 1 : -1;
+                v[
+                  (v.findIndex((e) => e.p.id === E.id) + t + v.length) %
+                    v.length
+                ].g.focus();
               }
-            ],
-            "secondSourceElevationFt": 3050.6,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.4,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "bundleNotes": "The official 2025 list marks these two neighboring peaks with *, meaning combined into one hike for the list. Both summits are required for tracker completion.",
-            "range": "Baldface",
-            "town": "Jackson",
-            "viewRating": 9,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12573",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
+            }),
+            v.push({ p: E, point: L, g: N, line: M, anchor: C, ring: F }));
+        }
+        let drawFrame = 0;
+        function requestDraw() {
+          if (!drawFrame) drawFrame = requestAnimationFrame(draw);
+        }
+        function draw() {
+          if (drawFrame) cancelAnimationFrame(drawFrame);
+          drawFrame = 0;
+          const n = p.getBoundingClientRect(),
+            o = n.width,
+            a = n.height;
+          if (!o || !a) return;
+          p.setAttribute("viewBox", `0 0 ${o} ${a}`);
+          const i = Math.min(o / y.w, a / y.h),
+            r = (o - y.w * i) / 2,
+            l = (a - y.h * i) / 2;
+          (u.setAttribute("width", o),
+            u.setAttribute("height", a),
+            u.setAttribute("viewBox", `${y.x} ${y.y} ${y.w} ${y.h}`),
+            t("compass").setAttribute("transform", `translate(${o - 700},0)`));
+          const s = v.map((e) => ({
+            ...e,
+            ax: r + (e.point.x - y.x) * i,
+            ay: l + (e.point.y - y.y) * i,
+            x: r + (e.point.x - y.x) * i,
+            y: l + (e.point.y - y.y) * i,
+          }));
+          for (let e = 0; e < 100; e++)
+            for (let e = 0; e < s.length; e++) {
+              const t = s[e];
+              ((t.x += 0.014 * (t.ax - t.x)), (t.y += 0.014 * (t.ay - t.y)));
+              for (let n = e + 1; n < s.length; n++) {
+                const e = s[n],
+                  o = e.x - t.x || 0.01,
+                  a = e.y - t.y || 0.01,
+                  i = Math.hypot(o, a),
+                  r = 28;
+                if (i < r) {
+                  const n = ((r - i) / i) * 0.42;
+                  ((t.x -= o * n),
+                    (t.y -= a * n),
+                    (e.x += o * n),
+                    (e.y += a * n));
+                }
+              }
             }
-          },
-          {
-            "id": 29,
-            "name": "Eagle Crag",
-            "elevationFt": 3020,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Eagle Crag",
-                "lat": 44.253624,
-                "lon": -71.071577,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=23548",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3020,
-                "secondSourceElevationFt": 3020.0,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=23548",
-                "secondSourceElevationRangeFt": [3020, 3040],
-                "secondSourceElevationQualifier": "lower bound of closed contour",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3020.0,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.0,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "secondSourceElevationRangeFt": [3020, 3040],
-            "secondSourceElevationQualifier": "lower bound of closed contour, not exact point elevation",
-            "secondSourceElevationDatum": "NAVD88",
-            "nameNotes": "Eagle Crag alone in the official 2025 list; Mt. Meader is not a required summit. This differs from the older NH Family Hikes paired entry.",
-            "range": "Baldface",
-            "town": "Beans Purchase",
-            "viewRating": 8,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=23548",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
+          for (const t of s) {
+            if (t.p.id === e.nextUp[0]) {
+              const e = Math.min(
+                o - 84,
+                Math.max(
+                  r + (w.getBBox().x + w.getBBox().width - y.x) * i,
+                  ...s.filter((e) => Math.abs(e.y - t.y) < 20).map((e) => e.x),
+                ) + 24,
+              );
+              t.g.querySelector("text").setAttribute("x", e - t.x);
             }
-          },
-          {
-            "id": 30,
-            "name": "Mt. Parker",
-            "elevationFt": 3013,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Parker",
-                "lat": 44.12353,
-                "lon": -71.29851,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12552",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 3013,
-                "secondSourceElevationFt": 3013.5,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12552",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 3013.5,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": -0.5,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Presidential",
-            "town": "Bartlett",
-            "viewRating": 7,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12552",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 31,
-            "name": "Mt. Shaw",
-            "elevationFt": 2990,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Shaw",
-                "lat": 43.74385,
-                "lon": -71.27418,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=6745",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2990,
-                "secondSourceElevationFt": 2989.8,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=6745",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2989.8,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.2,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Ossipee",
-            "town": "Moultonborough",
-            "viewRating": 8,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6745",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 32,
-            "name": "Rogers Ledge",
-            "elevationFt": 2965,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Rogers Ledge",
-                "lat": 44.55004,
-                "lon": -71.36174,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=28966",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2965,
-                "secondSourceElevationFt": 2952.4,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=28966",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2952.4,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 12.6,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "elevationNotes": "Official page retains 2965 ft; Peakbagger lidar gives 2952.4 ft. Preserve official value despite discrepancy.",
-            "range": "Pilot",
-            "town": "Kilkenny",
-            "viewRating": 8,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=28966",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 33,
-            "name": "Eastman Mountain",
-            "elevationFt": 2938,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Eastman Mountain",
-                "lat": 44.2157,
-                "lon": -71.06187,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=23549",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2938,
-                "secondSourceElevationFt": 2937.8,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=23549",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2937.8,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.2,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Baldface",
-            "town": "Chatham",
-            "viewRating": 7,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=23549",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 34,
-            "name": "Mt. Kearsarge",
-            "elevationFt": 2935,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Kearsarge",
-                "lat": 43.38323,
-                "lon": -71.857,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=6741",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2935,
-                "secondSourceElevationFt": 2934.4,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=6741",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2934.4,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.6,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Kearsarge Area",
-            "town": "Wilmot",
-            "viewRating": 8,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6741",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 35,
-            "name": "Mt. Cube (South Peak)",
-            "elevationFt": 2916,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Cube (South Peak)",
-                "lat": 43.88586,
-                "lon": -72.02284,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=6733",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2916,
-                "secondSourceElevationFt": 2915.0,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=6733",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2915.0,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 1.0,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "nameNotes": "Official Mt. Cube (South Peak); Peakbagger calls this summit Mount Cube. North Peak is not a required summit.",
-            "range": "Middle Connecticut River",
-            "town": "Orford",
-            "viewRating": 8,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6733",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 36,
-            "name": "Stinson Mountain",
-            "elevationFt": 2890,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Stinson Mountain",
-                "lat": 43.83469,
-                "lon": -71.7792,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12614",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2890,
-                "secondSourceElevationFt": 2889.6,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12614",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2889.6,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.4,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Stinson-Carr-Kineo",
-            "town": "Rumney",
-            "viewRating": 6,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12614",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 37,
-            "name": "Mt. Willard",
-            "elevationFt": 2850,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Willard",
-                "lat": 44.20394,
-                "lon": -71.41328,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=6929",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2850,
-                "secondSourceElevationFt": 2850.2,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=6929",
-                "done": true,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2850.2,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": -0.2,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Willey",
-            "town": "Harts Location",
-            "viewRating": 8,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6929",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 38,
-            "name": "Black Mountain (Benton)",
-            "elevationFt": 2829,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Black Mountain (Benton)",
-                "lat": 44.07469,
-                "lon": -71.9218,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12462",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2829,
-                "secondSourceElevationFt": 2829.2,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12462",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2829.2,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": -0.2,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Benton",
-            "town": "Benton",
-            "viewRating": 7,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12462",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 39,
-            "name": "South Moat Mountain",
-            "elevationFt": 2772,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "South Moat Mountain",
-                "lat": 44.017516,
-                "lon": -71.193578,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12605",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2772,
-                "secondSourceElevationFt": 2760.0,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12605",
-                "secondSourceElevationRangeFt": [2760, 2780],
-                "secondSourceElevationQualifier": "lower bound of closed contour",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2760.0,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 12.0,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "secondSourceElevationRangeFt": [2760, 2780],
-            "secondSourceElevationQualifier": "lower bound of closed contour, not exact point elevation",
-            "secondSourceElevationDatum": "NAVD88",
-            "range": "Moat",
-            "town": "Albany",
-            "viewRating": 9,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12605",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 40,
-            "name": "Welch & Dickey Mountains",
-            "elevationFt": 2722,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Welch Mountain",
-                "lat": 43.91902,
-                "lon": -71.57597,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=23554",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2598,
-                "secondSourceElevationFt": 2598.3,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=23554",
-                "done": false,
-                "date": null
-              },
-              {
-                "name": "Dickey Mountain",
-                "lat": 43.92298,
-                "lon": -71.57859,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12491",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2722,
-                "secondSourceElevationFt": 2722.0,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12491",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2722.0,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.0,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "bundleNotes": "The official 2025 list marks these two neighboring peaks with *, meaning combined into one hike for the list. Both summits are required for tracker completion.",
-            "range": "Lincoln-Waterville Area",
-            "town": "Waterville Valley",
-            "viewRating": 9,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12491",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 41,
-            "name": "Potash Mountain",
-            "elevationFt": 2691,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Potash Mountain",
-                "lat": 43.98199,
-                "lon": -71.3908,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12584",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2691,
-                "secondSourceElevationFt": 2691.3,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12584",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2691.3,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": -0.3,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Sandwich",
-            "town": "Waterville Valley",
-            "viewRating": 8,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12584",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 42,
-            "name": "Table Mountain",
-            "elevationFt": 2669,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Table Mountain",
-                "lat": 44.03183,
-                "lon": -71.26258,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=42616",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2669,
-                "secondSourceElevationFt": 2669.3,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=42616",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2669.3,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": -0.3,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Moat",
-            "town": "Bartlett",
-            "viewRating": 7,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=42616",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 43,
-            "name": "Iron Mountain",
-            "elevationFt": 2723,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Iron Mountain",
-                "lat": 44.1341,
-                "lon": -71.23896,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12516",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2723,
-                "secondSourceElevationFt": 2722.6,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12516",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2722.6,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.4,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Presidential",
-            "town": "Bartlett",
-            "rangeSource": "https://www.peakbagger.com/peak.aspx?pid=12516",
-            "townSource": "https://www.nhfamilyhikes.com/hikes.php?hike=Iron%20Mountain",
-            "replacesUserEntry": "Blueberry Mountain",
-            "secondSourceTown": "Bartlett",
-            "townNotes": "NH Family Hikes explicitly places the summit in Bartlett and the trailhead in Jackson; the official announcement uses Jackson as its locality.",
-            "viewRating": null,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12516",
-            "viewRatingSource": null,
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            },
-            "bundleNote": "Summit in Bartlett; trailhead in Jackson. The official announcement calls this Iron Mountain, Jackson.",
-            "ratingNote": "No verified summit-view rating in the supplied source. A hike rating is not a view rating."
-          },
-          {
-            "id": 44,
-            "name": "Mt. Israel",
-            "elevationFt": 2636,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Israel",
-                "lat": 43.8456,
-                "lon": -71.47185,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=23550",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2636,
-                "secondSourceElevationFt": 2636.5,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=23550",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2636.5,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": -0.5,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Sandwich",
-            "town": "Sandwich",
-            "viewRating": 7,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=23550",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 45,
-            "name": "Mt. Roberts",
-            "elevationFt": 2584,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Roberts",
-                "lat": 43.7563,
-                "lon": -71.32596,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=25686",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2584,
-                "secondSourceElevationFt": 2583.2,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=25686",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2583.2,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.8,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Ossipee",
-            "town": "Moultonborough",
-            "viewRating": 7,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=25686",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 46,
-            "name": "Mt. Pemigewasset",
-            "elevationFt": 2552,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Pemigewasset",
-                "lat": 44.09782,
-                "lon": -71.69903,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12554",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2552,
-                "secondSourceElevationFt": 2552.4,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12554",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2552.4,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": -0.4,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Kinsman",
-            "town": "Lincoln",
-            "viewRating": 7,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12554",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 47,
-            "name": "Mt. Hayes",
-            "elevationFt": 2573,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Hayes",
-                "lat": 44.41773,
-                "lon": -71.15737,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=6893",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2573,
-                "secondSourceElevationFt": 2573.0,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=6893",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2573.0,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.0,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Mahoosuc",
-            "town": "Shelburne",
-            "viewRating": 6,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6893",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 48,
-            "name": "Middle Sugarloaf",
-            "elevationFt": 2538,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Middle Sugarloaf",
-                "lat": 44.25153,
-                "lon": -71.5175,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12526",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2538,
-                "secondSourceElevationFt": 2537.4,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12526",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2537.4,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.6,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Little River",
-            "town": "Bethlehem",
-            "viewRating": 8,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12526",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 49,
-            "name": "Hedgehog Mountain",
-            "elevationFt": 2543,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Hedgehog Mountain",
-                "lat": 43.97362,
-                "lon": -71.36717,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12508",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2543,
-                "secondSourceElevationFt": 2542.5,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12508",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2542.5,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 0.5,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Sandwich",
-            "town": "Albany",
-            "viewRating": 6,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12508",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 50,
-            "name": "Pine Mountain (Gorham)",
-            "elevationFt": 2404,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Pine Mountain (Gorham)",
-                "lat": 44.36626,
-                "lon": -71.21472,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=6949",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2404,
-                "secondSourceElevationFt": 2404.3,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=6949",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2404.3,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": -0.3,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "range": "Presidential",
-            "town": "Gorham",
-            "viewRating": 9,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6949",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 51,
-            "name": "Mt. Morgan",
-            "elevationFt": 2213,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Morgan",
-                "lat": 43.803825,
-                "lon": -71.566283,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12549",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2213,
-                "secondSourceElevationFt": 2200.0,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12549",
-                "secondSourceElevationRangeFt": [2200, 2240],
-                "secondSourceElevationQualifier": "lower bound of closed contour",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2200.0,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": 13.0,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "secondSourceElevationRangeFt": [2200, 2240],
-            "secondSourceElevationQualifier": "lower bound of closed contour, not exact point elevation",
-            "secondSourceElevationDatum": "NAVD88",
-            "elevationNotes": "Official 2025 page gives Morgan 2213 ft and Percival 2200 ft. Peakbagger gives Morgan 2200-2240 ft and Percival 2212 ft NGVD29. Do not silently swap the official displayed heights; discrepancy remains.",
-            "range": "Squam",
-            "town": "Campton",
-            "viewRating": 8,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12549",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
-            }
-          },
-          {
-            "id": 52,
-            "name": "Mt. Percival",
-            "elevationFt": 2200,
-            "primaryElevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "membershipSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "listRevision": "June 2025",
-            "summits": [
-              {
-                "name": "Mt. Percival",
-                "lat": 43.809688,
-                "lon": -71.557202,
-                "source": "https://www.peakbagger.com/peak.aspx?pid=12555",
-                "coordinateVerified": true,
-                "coordinateDatum": "WGS84",
-                "elevationFt": 2200,
-                "secondSourceElevationFt": 2212.0,
-                "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12555",
-                "done": false,
-                "date": null
-              }
-            ],
-            "secondSourceElevationFt": 2212.0,
-            "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
-            "elevationDifferenceFt": -12.0,
-            "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-            "elevationNotes": "Official 2025 page gives Percival 2200 ft; Peakbagger gives 2212 ft NGVD29. Official Morgan is 2213 ft. Preserve official figures; apparent height/name discrepancy remains unresolved.",
-            "range": "Squam",
-            "town": "Campton",
-            "viewRating": 8,
-            "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12555",
-            "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
-            "log": {
-              "date": null,
-              "route": "",
-              "miles": null,
-              "gainFt": null,
-              "note": "",
-              "photo": null
+            (t.g.setAttribute(
+              "transform",
+              `translate(${t.x.toFixed(2)} ${t.y.toFixed(2)})`,
+            ),
+              t.line.setAttribute("x1", t.ax),
+              t.line.setAttribute("y1", t.ay),
+              t.line.setAttribute("x2", t.x),
+              t.line.setAttribute("y2", t.y),
+              t.anchor.setAttribute("cx", t.ax),
+              t.anchor.setAttribute("cy", t.ay));
+            const n = t.x > -20 && t.x < o + 20 && t.y > -20 && t.y < a + 20;
+            ((t.g.style.display = n ? "" : "none"),
+              (t.line.style.display = n ? "" : "none"),
+              (t.anchor.style.display = n ? "" : "none"));
+          }
+        }
+        function clampView() {
+          if (
+            ((y.w = Math.min(f.w, Math.max(f.w / 8, y.w))),
+            (y.h = (y.w * f.h) / f.w),
+            y.w === f.w)
+          )
+            ((y.x = 0), (y.y = 0));
+          else {
+            const e = new DOMPoint(y.x + y.w / 2, y.y + y.h / 2);
+            if (!w.isPointInFill(e)) {
+              const t = x.reduce((t, n) =>
+                Math.hypot(t.x - e.x, t.y - e.y) <
+                Math.hypot(n.x - e.x, n.y - e.y)
+                  ? t
+                  : n,
+              );
+              ((y.x = t.x - y.w / 2), (y.y = t.y - y.h / 2));
             }
           }
-        ]
-      }</script><script>{const e=JSON.parse(document.getElementById("data").textContent),t=e=>document.getElementById(e),n="http://www.w3.org/2000/svg",o=new Intl.NumberFormat("en-US"),a=e=>String(e??"").replace(/[&<>"']/g,e=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[e])),i=e=>{const t=e.summits.filter(e=>e.done).length;return t===e.summits.length?"complete":t?"partial":"not-started"},r=e=>({complete:"Complete",partial:"Partially complete","not-started":"Not started"}[i(e)]),l={id:e.nextUp[0],trigger:null},s=matchMedia("(max-width:599px)"),c=e=>e?new Date(e+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"}):"Date not logged",d=e.entries.filter(e=>"complete"===i(e)).length;t("complete-total").textContent=d,t("miles-total").textContent=e.entries.reduce((e,t)=>e+(Number(t.log.miles)||0),0).toFixed(1),t("gain-total").textContent=o.format(e.entries.reduce((e,t)=>e+(Number(t.log.gainFt)||0),0)),t("progress-percent").textContent=Math.round(d/e.entries.length*100)+"% complete";const m=e.nextUp.map(t=>e.entries.find(e=>e.id===t).name).join(" & ");function setTheme(e){"system"===e?delete document.documentElement.dataset.theme:document.documentElement.dataset.theme=e,document.querySelectorAll("[data-theme-choice]").forEach(t=>t.setAttribute("aria-pressed",t.dataset.themeChoice===e));try{"system"===e?localStorage.removeItem("52wav-theme"):localStorage.setItem("52wav-theme",e)}catch{}}t("next-button").textContent=m,e.entries.some(e=>e.summits.some(e=>e.done))&&(t("progress-caption").textContent=`${d} of 52 entries complete. Bundles count when every summit is checked.`),setTheme(document.documentElement.dataset.theme||"system"),document.querySelectorAll("[data-theme-choice]").forEach(e=>e.addEventListener("click",()=>setTheme(e.dataset.themeChoice)));const p=t("map"),u=t("geography"),h=t("pins"),g=t("leaders");function project(e,t){return{x:190+166*(e+72.6),y:640-220*(t-42.69)}}const y={x:0,y:0,w:700,h:680},f={w:700,h:680},w=t("state-outline"),x=Array.from({length:240},(e,t)=>w.getPointAtLength(w.getTotalLength()*t/239)),v=[];function element(e,t,o){const a=document.createElementNS(n,e);for(const[e,n]of Object.entries(t))a.setAttribute(e,n);return o&&o.append(a),a}for(const E of e.entries){const A=E.summits[0],L=project(A.lon,A.lat),M=element("line",{class:"leader"},g),C=element("circle",{class:"anchor"},g),N=element("g",{class:"pin "+i(E),role:"button",tabindex:"0","aria-label":`${E.name}, ${o.format(E.elevationFt)} feet, ${r(E)}${e.nextUp.includes(E.id)?", next up":""}`,"data-id":E.id},h);element("title",{},N).textContent=E.name,element("circle",{class:"hit",r:12},N),e.nextUp.includes(E.id)&&element("circle",{class:"next-ring",r:10},N);const F=element("circle",{class:"selected-ring",r:14,hidden:""},N);element("circle",{class:"outer",r:5},N),"partial"===i(E)&&element("circle",{class:"half",r:4.5,"clip-path":"url(#half-pin)"},N),E.id===e.nextUp[0]&&(element("text",{x:16,y:4},N).textContent="Next up"),N.addEventListener("click",e=>{performance.now()<k||select(E.id,e.currentTarget,!0)}),N.addEventListener("keydown",e=>{if("Enter"!==e.key&&" "!==e.key||(e.preventDefault(),select(E.id,N,!0)),"ArrowRight"===e.key||"ArrowDown"===e.key||"ArrowLeft"===e.key||"ArrowUp"===e.key){e.preventDefault();const t="ArrowRight"===e.key||"ArrowDown"===e.key?1:-1;v[(v.findIndex(e=>e.p.id===E.id)+t+v.length)%v.length].g.focus()}}),v.push({p:E,point:L,g:N,line:M,anchor:C,ring:F})}function draw(){const n=p.getBoundingClientRect(),o=n.width,a=n.height;if(!o||!a)return;p.setAttribute("viewBox",`0 0 ${o} ${a}`);const i=Math.min(o/y.w,a/y.h),r=(o-y.w*i)/2,l=(a-y.h*i)/2;u.setAttribute("width",o),u.setAttribute("height",a),u.setAttribute("viewBox",`${y.x} ${y.y} ${y.w} ${y.h}`),t("compass").setAttribute("transform",`translate(${o-700},0)`);const s=v.map(e=>({...e,ax:r+(e.point.x-y.x)*i,ay:l+(e.point.y-y.y)*i,x:r+(e.point.x-y.x)*i,y:l+(e.point.y-y.y)*i}));for(let e=0;e<100;e++)for(let e=0;e<s.length;e++){const t=s[e];t.x+=.014*(t.ax-t.x),t.y+=.014*(t.ay-t.y);for(let n=e+1;n<s.length;n++){const e=s[n],o=e.x-t.x||.01,a=e.y-t.y||.01,i=Math.hypot(o,a),r=19;if(i<r){const n=(r-i)/i*.42;t.x-=o*n,t.y-=a*n,e.x+=o*n,e.y+=a*n}}}for(const t of s){if(t.p.id===e.nextUp[0]){const e=Math.min(o-84,Math.max(r+(w.getBBox().x+w.getBBox().width-y.x)*i,...s.filter(e=>Math.abs(e.y-t.y)<20).map(e=>e.x))+24);t.g.querySelector("text").setAttribute("x",e-t.x)}t.g.setAttribute("transform",`translate(${t.x.toFixed(2)} ${t.y.toFixed(2)})`),t.line.setAttribute("x1",t.ax),t.line.setAttribute("y1",t.ay),t.line.setAttribute("x2",t.x),t.line.setAttribute("y2",t.y),t.anchor.setAttribute("cx",t.ax),t.anchor.setAttribute("cy",t.ay);const n=t.x>-20&&t.x<o+20&&t.y>-20&&t.y<a+20;t.g.style.display=n?"":"none",t.line.style.display=n?"":"none",t.anchor.style.display=n?"":"none"}}function clampView(){if(y.w=Math.min(f.w,Math.max(f.w/8,y.w)),y.h=y.w*f.h/f.w,y.w===f.w)y.x=0,y.y=0;else{const e=new DOMPoint(y.x+y.w/2,y.y+y.h/2);if(!w.isPointInFill(e)){const t=x.reduce((t,n)=>Math.hypot(t.x-e.x,t.y-e.y)<Math.hypot(n.x-e.x,n.y-e.y)?t:n);y.x=t.x-y.w/2,y.y=t.y-y.h/2}}draw()}function mapPoint(e,t){const n=p.getBoundingClientRect(),o=Math.min(n.width/y.w,n.height/y.h);return{x:y.x+(e-n.left-(n.width-y.w*o)/2)/o,y:y.y+(t-n.top-(n.height-y.h*o)/2)/o,scale:o}}function zoom(e,t,n){const o=p.getBoundingClientRect(),a=mapPoint(t=t??o.left+o.width/2,n=n??o.top+o.height/2),i=y.w;y.w=Math.min(f.w,Math.max(f.w/8,y.w*e)),y.h=y.w*f.h/f.w;const r=y.w/i;y.x=a.x-(a.x-y.x)*r,y.y=a.y-(a.y-y.y)*r,clampView()}t("zoom-in").onclick=()=>zoom(1/1.5),t("zoom-out").onclick=()=>zoom(1.5),t("reset-map").onclick=()=>{Object.assign(y,{x:0,y:0,w:f.w,h:f.h}),draw()},p.addEventListener("wheel",e=>{e.preventDefault(),zoom(Math.exp(Math.max(-.3,Math.min(.3,.002*e.deltaY))),e.clientX,e.clientY)},{passive:!1});let b=null,$=null,k=0;function endDrag(){b?.moved&&(k=performance.now()+250),b=null}function touchInfo(e){return{x:(e[0].clientX+e[1].clientX)/2,y:(e[0].clientY+e[1].clientY)/2,d:Math.hypot(e[0].clientX-e[1].clientX,e[0].clientY-e[1].clientY)}}p.addEventListener("pointerdown",e=>{"touch"!==e.pointerType&&0===e.button&&(b={x:e.clientX,y:e.clientY,viewX:y.x,viewY:y.y,scale:mapPoint(e.clientX,e.clientY).scale,moved:!1,pointerId:e.pointerId})}),p.addEventListener("pointermove",e=>{if(!b||b.pointerId!==e.pointerId)return;const t=e.clientX-b.x,n=e.clientY-b.y;Math.hypot(t,n)>4&&!b.moved&&(b.moved=!0,p.setPointerCapture(e.pointerId)),b.moved&&(y.x=b.viewX-t/b.scale,y.y=b.viewY-n/b.scale,clampView())}),p.addEventListener("pointerup",endDrag),p.addEventListener("pointercancel",endDrag),p.addEventListener("touchstart",e=>{2===e.touches.length&&(e.preventDefault(),$=touchInfo(e.touches))},{passive:!1}),p.addEventListener("touchmove",e=>{if(2!==e.touches.length||!$)return;e.preventDefault();const t=touchInfo(e.touches);zoom($.d/t.d,$.x,$.y);const n=mapPoint(t.x,t.y).scale;y.x-=(t.x-$.x)/n,y.y-=(t.y-$.y)/n,$=t,clampView(),k=performance.now()+300},{passive:!1}),p.addEventListener("touchend",()=>{$=null}),p.addEventListener("touchcancel",()=>{$=null});const S=t("strip");for(const P of e.entries){const D=document.createElement("button");D.className="cell "+i(P)+(e.nextUp.includes(P.id)?" next":""),D.dataset.id=P.id,D.style.setProperty("--i",P.id-1),D.setAttribute("aria-label",`${P.id}. ${P.name}: ${r(P)}${e.nextUp.includes(P.id)?", next up":""}`),D.setAttribute("aria-pressed","false"),D.title=P.name,D.onclick=()=>select(P.id,D,!0),S.append(D)}if("IntersectionObserver"in window){const I=new IntersectionObserver(e=>{e.some(e=>e.isIntersecting)&&(S.querySelectorAll(".cell").forEach(e=>e.classList.add("visible")),I.disconnect())},{threshold:.1});I.observe(S)}else S.querySelectorAll(".cell").forEach(e=>e.classList.add("visible"));function renderList(){const n=t("search").value.trim().toLowerCase(),r=e.entries.filter(e=>`${e.name} ${e.range} ${e.town} ${e.summits.map(e=>e.name).join(" ")}`.toLowerCase().includes(n));t("peak-list").innerHTML=r.map(t=>`<button class="peak-row" data-id="${t.id}" aria-pressed="${t.id===l.id}"><span class="mono muted">${String(t.id).padStart(2,"0")}</span><span class="peak-name">${a(t.name)}</span><span class="row-meta mono muted">${e.nextUp.includes(t.id)?'<i class="dot" aria-label="Next up"></i>':""}${"complete"===i(t)?'<i class="row-complete" aria-label="Complete"></i>':"partial"===i(t)?'<i class="row-partial" aria-label="Partial"></i>':""}${o.format(t.elevationFt)} ft</span></button>`).join(""),t("list-count").textContent=`${r.length} ${1===r.length?"peak":"peaks"}`,t("no-results").hidden=0!==r.length,t("peak-list").querySelectorAll("button").forEach(e=>e.onclick=()=>select(Number(e.dataset.id),e,!0))}function renderDetail(n){const l=n.summits.some(e=>e.done)||n.log.date||n.log.note||n.log.route||null!==n.log.miles||null!==n.log.gainFt||n.log.photo,s=n.summits.map(e=>`<li><input type="checkbox" disabled ${e.done?"checked":""} aria-label="${a(e.name)} ${e.done?"complete":"not completed"}"><span>${a(e.name)}${e.done?`<span class="summit-date">${c(e.date)}</span>`:""}</span></li>`).join("");t("detail-index").textContent=`Peak ${String(n.id).padStart(2,"0")} / 52${e.nextUp.includes(n.id)?" · Next up":""}`;const d=`<dl><dt>Elevation</dt><dd>${o.format(n.elevationFt)} ft</dd><dt>Range</dt><dd>${a(n.range)}</dd><dt>Town</dt><dd>${a(n.town)}</dd><dt>View rating</dt><dd>${null===n.viewRating?"Not rated":n.viewRating+" / 10"}</dd></dl>`,m=l?`<div class="empty-log"><h3>Hiking log</h3><p class="mono muted">${c(n.log.date)}</p>${n.log.photo?`<img class="photo" src="${a(n.log.photo.url||n.log.photo)}" alt="${a(n.log.photo.alt||"Summit photo of "+n.name)}">`:'<div class="photo photo-placeholder">No summit photo yet</div>'}<dl><dt>Route</dt><dd>${a(n.log.route||"Not logged")}</dd><dt>Miles</dt><dd>${null===n.log.miles?"Not logged":a(n.log.miles)+" mi"}</dd><dt>Gain</dt><dd>${null===n.log.gainFt?"Not logged":o.format(n.log.gainFt)+" ft"}</dd></dl><p class="trip-note">${a(n.log.note||"No trip report yet.")}</p></div>`:'<div class="empty-log"><h3>A view to look forward to.</h3><p class="mono muted">No hike logged yet. Route, mileage, elevation gain and a summit photo will appear here after the hike.</p></div>',p=n.secondSourceElevationFt&&Math.round(n.secondSourceElevationFt)!==n.elevationFt?`<p class="data-note mono">Official list: ${o.format(n.elevationFt)} ft.<br>Peakbagger: ${n.secondSourceElevationRangeFt?n.secondSourceElevationRangeFt.map(e=>o.format(e)).join("–"):o.format(n.secondSourceElevationFt)} ft${n.secondSourceElevationRangeFt?" (contour range)":""}. Elevations vary between sources.</p>`:"";t("detail-content").innerHTML=`<h2 id="detail-name">${a(n.name)}</h2><p class="status mono muted"><i class="status-mark ${i(n)}" aria-hidden="true"></i>${r(n)}</p>${d}<div class="summits"><h3>${n.summits.length>1?"Summits in this entry":"Summit"}</h3><ul>${s}</ul>${n.summits.length>1?'<p class="mono muted">All summits must be checked to complete this entry.</p>':""}</div>${m}${n.bundleNote?`<p class="data-note mono">${a(n.bundleNote)}</p>`:""}<a class="source-link" href="${a(n.summits[0].source)}" target="_blank" rel="noopener">Summit coordinates / Peakbagger ↗</a>${p}`}function openSheet(e){l.trigger=e,t("detail").classList.add("sheet-open"),t("backdrop").classList.add("open"),t("detail").setAttribute("role","dialog"),t("detail").setAttribute("aria-modal","true"),document.querySelector("header").inert=!0,t("main").querySelectorAll(":scope > *:not(.explorer)").forEach(e=>e.inert=!0),document.querySelector(".map-area").inert=!0,document.querySelector("footer").inert=!0,document.body.style.overflow="hidden",t("close-detail").focus()}function closeSheet(){const e=t("detail").classList.contains("sheet-open");t("detail").classList.remove("sheet-open"),t("backdrop").classList.remove("open"),t("detail").removeAttribute("role"),t("detail").removeAttribute("aria-modal"),document.querySelector("header").inert=!1,t("main").querySelectorAll(":scope > *:not(.explorer)").forEach(e=>e.inert=!1),document.querySelector(".map-area").inert=!1,document.querySelector("footer").inert=!1,document.body.style.overflow="",e&&l.trigger?.isConnected&&l.trigger.focus({preventScroll:!0})}function select(n,a,i){const c=e.entries.find(e=>e.id===n);c&&(l.id=n,renderDetail(c),document.querySelectorAll(".cell,.peak-row").forEach(e=>e.setAttribute("aria-pressed",Number(e.dataset.id)===n)),v.forEach(e=>{e.ring.toggleAttribute("hidden",e.p.id!==n),e.g.setAttribute("aria-pressed",e.p.id===n)}),t("announcement").textContent=`${c.name}. ${r(c)}. ${o.format(c.elevationFt)} feet.`,i&&(s.matches?openSheet(a):t("detail").focus({preventScroll:!0})))}t("search").addEventListener("input",renderList),t("next-button").onclick=t=>select(e.nextUp[0],t.currentTarget,!0),t("close-detail").onclick=closeSheet,t("backdrop").onclick=closeSheet,document.addEventListener("keydown",e=>{if(t("detail").classList.contains("sheet-open")&&("Escape"===e.key&&(e.preventDefault(),closeSheet()),"Tab"===e.key)){const n=[...t("detail").querySelectorAll("button:not(:disabled),a[href],input:not(:disabled),textarea")],o=n[0],a=n.at(-1);e.shiftKey&&document.activeElement===o?(e.preventDefault(),a.focus()):e.shiftKey||document.activeElement!==a||(e.preventDefault(),o.focus())}}),s.addEventListener("change",closeSheet),t("source-notes").innerHTML=`<p>This tracker follows the June 2025 list. Bald Peak (Easton), Owlshead (Carroll) and Iron Mountain replace Starr King, Cherry/Martha and Blueberry. Exactly 52 entries are counted. Numbers preserve the original seed order with replacements; they are not an official ranking.</p><p>Membership, names and displayed elevations follow <a href="https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html" target="_blank" rel="noopener">the official 2025 list</a>, cross-checked against <a href="https://www.kenmacgray.org/52/peaks.shtml" target="_blank" rel="noopener">Ken MacGray’s list</a> and <a href="https://www.peakbagger.com/list.aspx?lid=5170" target="_blank" rel="noopener">Peakbagger</a>. Peakbagger’s different elevation figures are retained alongside the official elevations in the data and details.</p><p>Ranges, towns and subjective view ratings are compiled from <a href="https://www.nhfamilyhikes.com/52WAV.php" target="_blank" rel="noopener">NH Family Hikes</a>. Ratings not verified for a new entry are left blank, not invented.</p><p>Coordinates come from the individual Peakbagger pages linked in each entry. Pins use the first summit in a bundle. Fine lines connect displaced pins to their geographic positions. Boundary: public-domain <a href="https://github.com/uscensusbureau/citysdk/blob/master/v2/GeoJSON/500k/2022/state.json" target="_blank" rel="noopener">US Census 2022 cartographic boundary</a>, simplified and embedded; no map service is used.</p><p>${a(e.bundlePolicy)}</p><p>${a(e.seedNote)}</p>`,renderList(),select(l.id,null,!1),new ResizeObserver(draw).observe(p),draw()}</script></body></html>
+          requestDraw();
+        }
+        function mapPoint(e, t) {
+          const n = p.getBoundingClientRect(),
+            o = Math.min(n.width / y.w, n.height / y.h);
+          return {
+            x: y.x + (e - n.left - (n.width - y.w * o) / 2) / o,
+            y: y.y + (t - n.top - (n.height - y.h * o) / 2) / o,
+            scale: o,
+          };
+        }
+        function zoom(e, t, n) {
+          const o = p.getBoundingClientRect(),
+            a = mapPoint(
+              (t = t ?? o.left + o.width / 2),
+              (n = n ?? o.top + o.height / 2),
+            ),
+            i = y.w;
+          ((y.w = Math.min(f.w, Math.max(f.w / 8, y.w * e))),
+            (y.h = (y.w * f.h) / f.w));
+          const r = y.w / i;
+          ((y.x = a.x - (a.x - y.x) * r),
+            (y.y = a.y - (a.y - y.y) * r),
+            clampView());
+        }
+        ((t("zoom-in").onclick = () => zoom(1 / 1.5)),
+          (t("zoom-out").onclick = () => zoom(1.5)),
+          (t("reset-map").onclick = () => {
+            (Object.assign(y, { x: 0, y: 0, w: f.w, h: f.h }), draw());
+          }),
+          p.addEventListener(
+            "wheel",
+            (e) => {
+              const pixels =
+                e.deltaY *
+                (e.deltaMode === 1
+                  ? 16
+                  : e.deltaMode === 2
+                    ? p.clientHeight
+                    : 1);
+              (e.preventDefault(),
+                zoom(
+                  Math.exp(Math.max(-0.7, Math.min(0.7, 0.006 * pixels))),
+                  e.clientX,
+                  e.clientY,
+                ));
+            },
+            { passive: !1 },
+          ));
+        let b = null,
+          $ = null,
+          k = 0;
+        function endDrag() {
+          (b?.moved && (k = performance.now() + 250), (b = null));
+        }
+        function touchInfo(e) {
+          return {
+            x: (e[0].clientX + e[1].clientX) / 2,
+            y: (e[0].clientY + e[1].clientY) / 2,
+            d: Math.hypot(
+              e[0].clientX - e[1].clientX,
+              e[0].clientY - e[1].clientY,
+            ),
+          };
+        }
+        (p.addEventListener("pointerdown", (e) => {
+          "touch" !== e.pointerType &&
+            0 === e.button &&
+            (b = {
+              x: e.clientX,
+              y: e.clientY,
+              viewX: y.x,
+              viewY: y.y,
+              scale: mapPoint(e.clientX, e.clientY).scale,
+              moved: !1,
+              pointerId: e.pointerId,
+            });
+        }),
+          p.addEventListener("pointermove", (e) => {
+            if (!b || b.pointerId !== e.pointerId) return;
+            const t = e.clientX - b.x,
+              n = e.clientY - b.y;
+            (Math.hypot(t, n) > 4 &&
+              !b.moved &&
+              ((b.moved = !0), p.setPointerCapture(e.pointerId)),
+              b.moved &&
+                ((y.x = b.viewX - t / b.scale),
+                (y.y = b.viewY - n / b.scale),
+                clampView()));
+          }),
+          p.addEventListener("pointerup", endDrag),
+          p.addEventListener("pointercancel", endDrag),
+          p.addEventListener(
+            "touchstart",
+            (e) => {
+              2 === e.touches.length &&
+                (e.preventDefault(), ($ = touchInfo(e.touches)));
+            },
+            { passive: !1 },
+          ),
+          p.addEventListener(
+            "touchmove",
+            (e) => {
+              if (2 !== e.touches.length || !$) return;
+              e.preventDefault();
+              const t = touchInfo(e.touches);
+              zoom($.d / t.d, $.x, $.y);
+              const n = mapPoint(t.x, t.y).scale;
+              ((y.x -= (t.x - $.x) / n),
+                (y.y -= (t.y - $.y) / n),
+                ($ = t),
+                clampView(),
+                (k = performance.now() + 300));
+            },
+            { passive: !1 },
+          ),
+          p.addEventListener("touchend", () => {
+            $ = null;
+          }),
+          p.addEventListener("touchcancel", () => {
+            $ = null;
+          }));
+        const S = t("strip");
+        for (const P of e.entries) {
+          const D = document.createElement("button");
+          ((D.className =
+            "cell " + i(P) + (e.nextUp.includes(P.id) ? " next" : "")),
+            (D.dataset.id = P.id),
+            D.style.setProperty("--i", P.id - 1),
+            D.setAttribute(
+              "aria-label",
+              `${P.id}. ${P.name}: ${r(P)}${e.nextUp.includes(P.id) ? ", next up" : ""}`,
+            ),
+            D.setAttribute("aria-pressed", "false"),
+            (D.title = P.name),
+            (D.onclick = () => select(P.id, D, !0)),
+            S.append(D));
+        }
+        if ("IntersectionObserver" in window) {
+          const I = new IntersectionObserver(
+            (e) => {
+              e.some((e) => e.isIntersecting) &&
+                (S.querySelectorAll(".cell").forEach((e) =>
+                  e.classList.add("visible"),
+                ),
+                I.disconnect());
+            },
+            { threshold: 0.1 },
+          );
+          I.observe(S);
+        } else
+          S.querySelectorAll(".cell").forEach((e) =>
+            e.classList.add("visible"),
+          );
+        function renderList() {
+          const n = t("search").value.trim().toLowerCase(),
+            r = e.entries.filter((e) =>
+              `${e.name} ${e.range} ${e.town} ${e.summits.map((e) => e.name).join(" ")}`
+                .toLowerCase()
+                .includes(n),
+            );
+          ((t("peak-list").innerHTML = r
+            .map(
+              (t) =>
+                `<button class="peak-row" data-id="${t.id}" aria-pressed="${t.id === l.id}"><span class="mono muted">${String(t.id).padStart(2, "0")}</span><span class="peak-name">${a(t.name)}</span><span class="row-meta mono muted">${e.nextUp.includes(t.id) ? '<i class="dot" aria-label="Next up"></i>' : ""}${"complete" === i(t) ? '<i class="row-complete" aria-label="Complete"></i>' : "partial" === i(t) ? '<i class="row-partial" aria-label="Partial"></i>' : ""}${o.format(t.elevationFt)} ft</span></button>`,
+            )
+            .join("")),
+            (t("list-count").textContent =
+              `${r.length} ${1 === r.length ? "peak" : "peaks"}`),
+            (t("no-results").hidden = 0 !== r.length),
+            t("peak-list")
+              .querySelectorAll("button")
+              .forEach(
+                (e) => (e.onclick = () => select(Number(e.dataset.id), e, !0)),
+              ));
+        }
+        function renderDetail(n) {
+          const l =
+              n.summits.some((e) => e.done) ||
+              n.log.date ||
+              n.log.note ||
+              n.log.route ||
+              null !== n.log.miles ||
+              null !== n.log.gainFt ||
+              n.log.photo,
+            s = n.summits
+              .map(
+                (e) =>
+                  `<li><input type="checkbox" disabled ${e.done ? "checked" : ""} aria-label="${a(e.name)} ${e.done ? "complete" : "not completed"}"><span>${a(e.name)}${e.done ? `<span class="summit-date">${c(e.date)}</span>` : ""}</span></li>`,
+              )
+              .join("");
+          t("detail-index").textContent =
+            `Peak ${String(n.id).padStart(2, "0")} / 52${e.nextUp.includes(n.id) ? " · Next up" : ""}`;
+          const d = `<dl><dt>Elevation</dt><dd>${o.format(n.elevationFt)} ft</dd><dt>Range</dt><dd>${a(n.range)}</dd><dt>Town</dt><dd>${a(n.town)}</dd><dt>View rating</dt><dd>${null === n.viewRating ? "Not rated" : n.viewRating + " / 10"}</dd></dl>`,
+            m = l
+              ? `<div class="empty-log"><h3>Hiking log</h3><p class="mono muted">${c(n.log.date)}</p>${n.log.photo ? `<img class="photo" src="${a(n.log.photo.url || n.log.photo)}" alt="${a(n.log.photo.alt || "Summit photo of " + n.name)}">` : '<div class="photo photo-placeholder">No summit photo yet</div>'}<dl><dt>Route</dt><dd>${a(n.log.route || "Not logged")}</dd><dt>Miles</dt><dd>${null === n.log.miles ? "Not logged" : a(n.log.miles) + " mi"}</dd><dt>Gain</dt><dd>${null === n.log.gainFt ? "Not logged" : o.format(n.log.gainFt) + " ft"}</dd></dl><p class="trip-note">${a(n.log.note || "No trip report yet.")}</p></div>`
+              : '<div class="empty-log"><h3>A view to look forward to.</h3><p class="mono muted">No hike logged yet. Route, mileage, elevation gain and a summit photo will appear here after the hike.</p></div>',
+            p =
+              n.secondSourceElevationFt &&
+              Math.round(n.secondSourceElevationFt) !== n.elevationFt
+                ? `<p class="data-note mono">Official list: ${o.format(n.elevationFt)} ft.<br>Peakbagger: ${n.secondSourceElevationRangeFt ? n.secondSourceElevationRangeFt.map((e) => o.format(e)).join("–") : o.format(n.secondSourceElevationFt)} ft${n.secondSourceElevationRangeFt ? " (contour range)" : ""}. Elevations vary between sources.</p>`
+                : "";
+          t("detail-content").innerHTML =
+            `<h2 id="detail-name">${a(n.name)}</h2><p class="status mono muted"><i class="status-mark ${i(n)}" aria-hidden="true"></i>${r(n)}</p>${d}<div class="summits"><h3>${n.summits.length > 1 ? "Summits in this entry" : "Summit"}</h3><ul>${s}</ul>${n.summits.length > 1 ? '<p class="mono muted">All summits must be checked to complete this entry.</p>' : ""}</div>${m}${n.bundleNote ? `<p class="data-note mono">${a(n.bundleNote)}</p>` : ""}<a class="source-link" href="${a(n.summits[0].source)}" target="_blank" rel="noopener">Summit coordinates / Peakbagger ↗</a>${p}`;
+        }
+        function openSheet(e) {
+          ((l.trigger = e),
+            t("detail").classList.add("sheet-open"),
+            t("backdrop").classList.add("open"),
+            t("detail").setAttribute("role", "dialog"),
+            t("detail").setAttribute("aria-modal", "true"),
+            (document.querySelector("header").inert = !0),
+            t("main")
+              .querySelectorAll(":scope > *:not(.explorer)")
+              .forEach((e) => (e.inert = !0)),
+            (document.querySelector(".map-area").inert = !0),
+            (document.querySelector("footer").inert = !0),
+            (document.body.style.overflow = "hidden"),
+            t("close-detail").focus());
+        }
+        function closeSheet() {
+          const e = t("detail").classList.contains("sheet-open");
+          (t("detail").classList.remove("sheet-open"),
+            t("backdrop").classList.remove("open"),
+            t("detail").removeAttribute("role"),
+            t("detail").removeAttribute("aria-modal"),
+            (document.querySelector("header").inert = !1),
+            t("main")
+              .querySelectorAll(":scope > *:not(.explorer)")
+              .forEach((e) => (e.inert = !1)),
+            (document.querySelector(".map-area").inert = !1),
+            (document.querySelector("footer").inert = !1),
+            (document.body.style.overflow = ""),
+            e &&
+              l.trigger?.isConnected &&
+              l.trigger.focus({ preventScroll: !0 }));
+        }
+        function select(n, a, i) {
+          const c = e.entries.find((e) => e.id === n);
+          c &&
+            ((l.id = n),
+            renderDetail(c),
+            document
+              .querySelectorAll(".cell,.peak-row")
+              .forEach((e) =>
+                e.setAttribute("aria-pressed", Number(e.dataset.id) === n),
+              ),
+            v.forEach((e) => {
+              (e.ring.toggleAttribute("hidden", e.p.id !== n),
+                e.g.setAttribute("aria-pressed", e.p.id === n));
+            }),
+            (t("announcement").textContent =
+              `${c.name}. ${r(c)}. ${o.format(c.elevationFt)} feet.`),
+            i &&
+              (s.matches
+                ? openSheet(a)
+                : t("detail").focus({ preventScroll: !0 })));
+        }
+        (t("search").addEventListener("input", renderList),
+          (t("next-button").onclick = (t) =>
+            select(e.nextUp[0], t.currentTarget, !0)),
+          (t("close-detail").onclick = closeSheet),
+          (t("backdrop").onclick = closeSheet),
+          document.addEventListener("keydown", (e) => {
+            if (
+              t("detail").classList.contains("sheet-open") &&
+              ("Escape" === e.key && (e.preventDefault(), closeSheet()),
+              "Tab" === e.key)
+            ) {
+              const n = [
+                  ...t("detail").querySelectorAll(
+                    "button:not(:disabled),a[href],input:not(:disabled),textarea",
+                  ),
+                ],
+                o = n[0],
+                a = n.at(-1);
+              e.shiftKey && document.activeElement === o
+                ? (e.preventDefault(), a.focus())
+                : e.shiftKey ||
+                  document.activeElement !== a ||
+                  (e.preventDefault(), o.focus());
+            }
+          }),
+          s.addEventListener("change", closeSheet),
+          (t("source-notes").innerHTML =
+            `<p>This tracker follows the June 2025 list. Bald Peak (Easton), Owlshead (Carroll) and Iron Mountain replace Starr King, Cherry/Martha and Blueberry. Exactly 52 entries are counted. Numbers preserve the original seed order with replacements; they are not an official ranking.</p><p>Membership, names and displayed elevations follow <a href="https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html" target="_blank" rel="noopener">the official 2025 list</a>, cross-checked against <a href="https://www.kenmacgray.org/52/peaks.shtml" target="_blank" rel="noopener">Ken MacGray’s list</a> and <a href="https://www.peakbagger.com/list.aspx?lid=5170" target="_blank" rel="noopener">Peakbagger</a>. Peakbagger’s different elevation figures are retained alongside the official elevations in the data and details.</p><p>Ranges, towns and subjective view ratings are compiled from <a href="https://www.nhfamilyhikes.com/52WAV.php" target="_blank" rel="noopener">NH Family Hikes</a>. Ratings not verified for a new entry are left blank, not invented.</p><p>Coordinates come from the individual Peakbagger pages linked in each entry. Pins use the first summit in a bundle. Fine lines connect displaced pins to their geographic positions. Boundary: public-domain <a href="https://github.com/uscensusbureau/citysdk/blob/master/v2/GeoJSON/500k/2022/state.json" target="_blank" rel="noopener">US Census 2022 cartographic boundary</a>, simplified and embedded; no map service is used.</p><p>${a(e.bundlePolicy)}</p>`),
+          renderList(),
+          select(l.id, null, !1),
+          new ResizeObserver(draw).observe(p),
+          draw());
+        t("source-notes").insertAdjacentHTML(
+          "beforeend",
+          e.seedNote ? `<p>${a(e.seedNote)}</p>` : "",
+        );
+        t("main").hidden = false;
+        t("data-status").hidden = true;
+      }
+      loadTracker().catch(() => {
+        const status = document.getElementById("data-status");
+        status.setAttribute("role", "alert");
+        status.innerHTML =
+          'The hiking log could not be loaded. Check your connection and <a href="">reload the page</a>.';
+      });
+    </script>
+  </body>
+</html>

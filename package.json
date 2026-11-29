@@ -1,0 +1,12 @@
+{
+  "name": "52wav-progress",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "format:check": "prettier --check index.html data.json admin/ tests/ package.json"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2",
+    "prettier": "3.6.2"
+  }
+}

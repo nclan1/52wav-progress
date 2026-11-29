@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://api.github.com; img-src blob: https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <title>Owner portal · Nolan’s 52WAV</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="admin.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a href="../">← Back to the tracker</a>
+      <span>52 With a View / Owner portal</span>
+      <button id="sign-out" hidden>Sign out</button>
+    </header>
+    <main>
+      <section id="login" class="login" aria-labelledby="login-title">
+        <p class="eyebrow">Your record, kept up to date.</p>
+        <h1 id="login-title">A little more<br />of the story.</h1>
+        <p>
+          Log a summit, add a photo, or plan the next outing. Only Nolan’s
+          GitHub account can save changes.
+        </p>
+        <form id="login-form">
+          <label for="token">GitHub access token</label>
+          <input
+            id="token"
+            type="password"
+            required
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            aria-describedby="token-help"
+          />
+          <p id="token-help" class="hint">
+            Your token stays in memory for this tab only. Signing out or
+            reloading clears it. Never share it or paste it into chat.
+          </p>
+          <button class="primary" id="connect" type="submit">
+            Connect GitHub
+          </button>
+        </form>
+        <details>
+          <summary>First time? Create a restricted token</summary>
+          <ol>
+            <li>
+              Open
+              <a
+                href="https://github.com/settings/personal-access-tokens/new"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub’s fine-grained token settings</a
+              >
+              while signed in as <strong>nclan1</strong>.
+            </li>
+            <li>
+              Name it “52WAV owner portal” and choose an expiration, such as 30
+              days.
+            </li>
+            <li>
+              Set resource owner to <strong>nclan1</strong>. Under repository
+              access, choose
+              <strong>Only select repositories → 52wav-progress</strong>.
+            </li>
+            <li>
+              Under repository permissions, set
+              <strong>Contents → Read and write</strong>. Leave other
+              permissions unchanged.
+            </li>
+            <li>
+              Generate the token and enter it above. You will need a new token
+              when it expires.
+            </li>
+          </ol>
+          <p class="hint">
+            Saving creates a GitHub update automatically—no terminal or manual
+            commits. The log and photos are public. The token can edit this
+            repository, so use it only on your trusted, HTTPS portal.
+          </p>
+        </details>
+      </section>
+      <section id="workspace" hidden aria-labelledby="workspace-title">
+        <div class="workspace-heading">
+          <div>
+            <p class="eyebrow">Nolan’s hiking log</p>
+            <h1 id="workspace-title">Keep the story going.</h1>
+          </div>
+          <button id="reload" type="button">Reload latest data</button>
+        </div>
+        <p id="summary" class="hint"></p>
+        <div class="editor-layout">
+          <nav aria-label="Choose a peak">
+            <label class="sr-only" for="peak-search">Find a peak</label>
+            <input type="search" id="peak-search" placeholder="Find a peak…" />
+            <div id="peak-list"></div>
+            <p id="no-peaks" class="hint" hidden>No matching peaks.</p>
+          </nav>
+          <form id="editor">
+            <fieldset id="editor-fields">
+              <div class="entry-heading">
+                <span class="eyebrow" id="entry-number"></span
+                ><span id="entry-state" class="hint"></span>
+              </div>
+              <h2 id="entry-name"></h2>
+              <fieldset class="summits">
+                <legend>Summits completed</legend>
+                <div id="summits"></div>
+                <p class="hint">
+                  A bundled entry counts as complete only when every summit is
+                  checked. Dates are optional.
+                </p>
+              </fieldset>
+              <label class="check"
+                ><input type="checkbox" id="next-up" /> Include in the next
+                outing</label
+              >
+              <p class="hint">
+                You can select more than one peak for an outing. Uncheck this on
+                peaks you no longer plan to hike next.
+              </p>
+              <div class="fields">
+                <label>Hike date<input type="date" id="hike-date" /></label>
+                <label class="wide"
+                  >Route<input
+                    type="text"
+                    id="route"
+                    maxlength="300"
+                    placeholder="Trail or loop name"
+                /></label>
+                <label
+                  >Miles<input
+                    type="number"
+                    id="miles"
+                    min="0"
+                    max="1000"
+                    step="0.01"
+                    inputmode="decimal"
+                /></label>
+                <label
+                  >Elevation gain (ft)<input
+                    type="number"
+                    id="gain"
+                    min="0"
+                    max="100000"
+                    step="1"
+                    inputmode="numeric"
+                /></label>
+                <label class="wide"
+                  >Trip notes<textarea
+                    id="note"
+                    rows="6"
+                    maxlength="10000"
+                    placeholder="Conditions, the view, something worth remembering…"
+                  ></textarea>
+                </label>
+              </div>
+              <fieldset class="photo-fields">
+                <legend>Summit photo</legend>
+                <p class="hint">
+                  JPEG, PNG, or WebP, up to 10 MB. Photos are resized and
+                  re-encoded before upload to remove camera metadata.
+                </p>
+                <input
+                  type="file"
+                  id="photo"
+                  accept="image/jpeg,image/png,image/webp"
+                />
+                <img id="photo-preview" alt="" hidden />
+                <label
+                  >Photo description<input
+                    id="photo-alt"
+                    type="text"
+                    maxlength="200"
+                    placeholder="Describe the view for screen readers"
+                /></label>
+                <button id="remove-photo" type="button" hidden>
+                  Remove photo from this entry
+                </button>
+              </fieldset>
+              <div class="save-bar">
+                <button class="primary" id="save" type="submit">
+                  Save changes
+                </button>
+                <p class="hint">
+                  Saved to the main tracker. Public updates can take a few
+                  minutes to appear.
+                </p>
+              </div>
+            </fieldset>
+          </form>
+        </div>
+      </section>
+      <p id="message" role="status" aria-live="polite"></p>
+      <p id="secure-warning" hidden>
+        This portal needs HTTPS before you enter a token.
+        <a href="https://nclan1.github.io/52wav-preview/admin/"
+          >Open the secure fallback portal</a
+        >.
+      </p>
+    </main>
+  </body>
+</html>
