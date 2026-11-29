@@ -149,7 +149,7 @@ textarea {
   font-weight: 600;
 }
 #connect {
-  margin-top: 24px;
+  margin-top: 16px;
 }
 details {
   border-top: 1px solid var(--line);
@@ -160,13 +160,6 @@ summary {
   cursor: pointer;
   padding: 8px 0;
   font-size: 14px;
-}
-ol {
-  padding-left: 20px;
-  font-size: 14px;
-}
-li + li {
-  margin-top: 12px;
 }
 .workspace-heading {
   display: flex;

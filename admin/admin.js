@@ -1,9 +1,7 @@
 "use strict";
 
-const repository = "nclan1/52wav-progress";
-const apiRoot = `https://api.github.com/repos/${repository}`;
 const $ = (id) => document.getElementById(id);
-let token = "";
+let signedIn = false;
 let data = null;
 let sha = "";
 let selected = null;
@@ -20,45 +18,41 @@ function message(text, error = false) {
 }
 
 async function api(path, options = {}) {
-  const response = await fetch(
-    path.startsWith("/")
-      ? `https://api.github.com${path}`
-      : `${apiRoot}/${path}`,
-    {
-      ...options,
-      cache: "no-store",
-      credentials: "omit",
-      redirect: "error",
-      headers: {
-        Accept: "application/vnd.github+json",
-        "X-GitHub-Api-Version": "2022-11-28",
-        Authorization: `Bearer ${token}`,
-        ...(options.body ? { "Content-Type": "application/json" } : {}),
-      },
+  const response = await fetch(`/api/${path}`, {
+    ...options,
+    cache: "no-store",
+    credentials: "same-origin",
+    redirect: "error",
+    headers: {
+      Accept: "application/json",
+      ...(options.body ? { "Content-Type": "application/json" } : {}),
+      ...options.headers,
     },
-  );
+  });
   if (!response.ok) {
     const error = new Error(
-      response.status === 401
-        ? "This token is invalid or expired. Sign out and reconnect with a new token."
-        : response.status === 409
-          ? "The log changed since you opened it. Your edits are still here; copy them before reloading the latest data."
-          : response.status === 403 || response.status === 404
-            ? "GitHub denied access. Use a token for 52wav-progress with Contents: Read and write."
-            : response.status === 429
-              ? "GitHub is rate limiting requests. Wait before trying again."
-              : `GitHub could not complete this request (HTTP ${response.status}). Your edits are still here.`,
+      path === "auth/login"
+        ? response.status === 401
+          ? "Incorrect password. Try again."
+          : response.status === 429
+            ? "Too many sign-in attempts. Wait 15 minutes, then try again."
+            : "Sign-in is unavailable right now. Check your connection or try again later."
+        : response.status === 401
+          ? "Your session has expired. Copy unsaved edits, then sign out and sign in again."
+          : response.status === 409
+            ? "The log changed since you opened it. Your edits are still here; copy them before reloading the latest data."
+            : response.status === 403 || response.status === 404
+              ? "GitHub denied access. Check or renew the server’s repository token with Contents: Read and write for 52wav-progress."
+              : response.status === 429
+                ? "GitHub is rate limiting requests. Wait before trying again."
+                : response.status === 400 || response.status === 422
+                  ? "Some log fields are invalid. Check the dates, numbers, and photo before saving."
+                  : `The portal could not complete this request (HTTP ${response.status}). Your edits are still here.`,
     );
     error.status = response.status;
     throw error;
   }
   return response.json();
-}
-
-function decode(content) {
-  return new TextDecoder().decode(
-    Uint8Array.from(atob(content.replace(/\s/g, "")), (c) => c.charCodeAt(0)),
-  );
 }
 
 function encode(bytes) {
@@ -79,8 +73,8 @@ function state(entry) {
 }
 
 async function loadData() {
-  const file = await api("contents/data.json?ref=main");
-  const latest = JSON.parse(decode(file.content));
+  const file = await api("log");
+  const latest = file.data;
   if (latest.edition !== 2025 || latest.entries.length !== 52)
     throw new Error(
       "The log is not the expected 2025 list. Nothing was changed.",
@@ -200,39 +194,49 @@ function showEntry(id) {
 
 $("login-form").addEventListener("submit", async (event) => {
   event.preventDefault();
-  if (!isSecureContext) return;
-  token = $("token").value.trim();
-  $("token").value = "";
+  if (!isSecureContext || $("connect").disabled) return;
   $("connect").disabled = true;
-  message("Connecting to GitHub…");
+  $("password").disabled = true;
+  message("Signing in…");
   try {
-    const user = await api("/user");
-    if (user.id !== 144292887)
-      throw new Error(
-        "Only Nolan’s GitHub account (nclan1) can use this portal.",
-      );
+    await api("auth/login", {
+      method: "POST",
+      body: JSON.stringify({ password: $("password").value }),
+    });
+    $("password").value = "";
+    signedIn = true;
+    $("sign-out").hidden = false;
     await loadData();
     $("login").hidden = true;
     $("workspace").hidden = false;
-    $("sign-out").hidden = false;
     $("entry-name").setAttribute("tabindex", "-1");
     $("entry-name").focus();
-    message("Connected as nclan1. Choose a peak to edit.");
+    message("Signed in. Choose a peak to edit.");
   } catch (error) {
-    token = "";
-    message(
-      error.message || "Could not connect to GitHub. Check your connection.",
-      true,
-    );
+    message(error.message || "Could not sign in. Try again.", true);
   } finally {
+    $("password").value = "";
+    $("password").disabled = false;
     $("connect").disabled = false;
+    if (!signedIn) $("password").focus();
   }
 });
 
-$("sign-out").onclick = () => {
+$("sign-out").onclick = async () => {
   if (saving || (dirty && !confirm("Sign out and discard unsaved changes?")))
     return;
-  token = "";
+  $("sign-out").disabled = true;
+  try {
+    await api("auth/logout", { method: "POST", body: "{}" });
+  } catch {
+    message(
+      "Sign out could not be confirmed. Check your connection and try again.",
+      true,
+    );
+    $("sign-out").disabled = false;
+    return;
+  }
+  signedIn = false;
   data = null;
   sha = "";
   selected = null;
@@ -245,8 +249,9 @@ $("sign-out").onclick = () => {
   $("workspace").hidden = true;
   $("sign-out").hidden = true;
   $("login").hidden = false;
-  $("token").focus();
-  message("Signed out. Your token has been cleared.");
+  $("sign-out").disabled = false;
+  $("password").focus();
+  message("Signed out. Your owner session has been cleared.");
 };
 
 $("peak-search").oninput = () => data && renderList();
@@ -358,7 +363,8 @@ $("remove-photo").onclick = () => {
 
 $("editor").addEventListener("submit", async (event) => {
   event.preventDefault();
-  if (saving || needsReload || !token || !$("editor").reportValidity()) return;
+  if (saving || needsReload || !signedIn || !$("editor").reportValidity())
+    return;
   const updated = structuredClone(data);
   const entry = updated.entries.find((entry) => entry.id === selected);
   entry.summits.forEach((summit, index) => {
@@ -390,7 +396,7 @@ $("editor").addEventListener("submit", async (event) => {
   let writeStarted = false;
   try {
     // Check the loaded version before uploading a photo or writing anything.
-    const latest = await api("contents/data.json?ref=main");
+    const latest = await api("log");
     if (latest.sha !== sha) {
       const error = new Error(
         "The log changed since you opened it. Your edits are still here; copy them before reloading the latest data.",
@@ -399,37 +405,34 @@ $("editor").addEventListener("submit", async (event) => {
       throw error;
     }
     if (photoBlob) {
-      const path = `photos/${selected}-${crypto.randomUUID()}.jpg`;
       const bytes = new Uint8Array(await photoBlob.arrayBuffer());
       writeStarted = true;
-      await api(`contents/${path}`, {
-        method: "PUT",
+      const uploaded = await api("photos", {
+        method: "POST",
         body: JSON.stringify({
-          message: `Add summit photo for ${entry.name}`,
-          branch: "main",
+          id: selected,
+          sha,
           content: encode(bytes),
         }),
       });
       entry.log.photo = {
-        url: `https://raw.githubusercontent.com/${repository}/main/${path}`,
+        url: uploaded.url,
         alt: $("photo-alt").value.trim() || `Summit photo of ${entry.name}`,
       };
     }
-    const content = encode(
-      new TextEncoder().encode(JSON.stringify(updated, null, 2) + "\n"),
-    );
     writeStarted = true;
-    const result = await api("contents/data.json", {
+    const result = await api("log", {
       method: "PUT",
       body: JSON.stringify({
-        message: `Update hiking log: ${entry.name}`,
-        branch: "main",
         sha,
-        content,
+        id: selected,
+        summits: entry.summits.map(({ done, date }) => ({ done, date })),
+        log: entry.log,
+        nextUp: updated.nextUp,
       }),
     });
-    data = updated;
-    sha = result.content.sha;
+    data = result.data;
+    sha = result.sha;
     dirty = false;
     renderList();
     showEntry(selected);
@@ -456,8 +459,43 @@ $("editor").addEventListener("submit", async (event) => {
   }
 });
 
-if (!isSecureContext) {
-  $("token").disabled = true;
-  $("connect").disabled = true;
-  $("secure-warning").hidden = false;
+async function initialize() {
+  if (!isSecureContext) {
+    $("secure-warning").hidden = false;
+    return;
+  }
+  try {
+    const response = await fetch("config.json", { cache: "no-store" });
+    if (!response.ok) throw new Error();
+    const { portalOrigin } = await response.json();
+    if (portalOrigin && portalOrigin !== location.origin) {
+      const url = new URL(portalOrigin);
+      if (url.protocol !== "https:" || url.origin !== portalOrigin)
+        throw new Error();
+      location.replace(`${url.origin}/admin/`);
+      return;
+    }
+    const session = await api("session");
+    $("password").disabled = false;
+    $("connect").disabled = false;
+    if (!session.authenticated) return;
+    signedIn = true;
+    $("sign-out").hidden = false;
+    await loadData();
+    $("login").hidden = true;
+    $("workspace").hidden = false;
+    $("entry-name").setAttribute("tabindex", "-1");
+    $("entry-name").focus();
+    message("Signed in. Choose a peak to edit.");
+  } catch (error) {
+    message(
+      signedIn
+        ? error.message ||
+            "Your log could not be loaded. Check your connection and try again."
+        : "Owner sign-in is unavailable on this host. Finish the hosted portal setup or check your connection. The public tracker is still available.",
+      true,
+    );
+  }
 }
+
+initialize();

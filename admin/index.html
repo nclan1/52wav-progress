@@ -7,7 +7,7 @@
     <meta name="referrer" content="no-referrer" />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://api.github.com; img-src blob: https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'; object-src 'none'"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src blob: https://raw.githubusercontent.com; base-uri 'none'; form-action 'self'; object-src 'none'"
     />
     <title>Owner portal · Nolan’s 52WAV</title>
     <link rel="stylesheet" href="style.css" />
@@ -15,7 +15,7 @@
   </head>
   <body>
     <header>
-      <a href="../">← Back to the tracker</a>
+      <a href="https://52wav.chanrithya.com/">← Back to the tracker</a>
       <span>52 With a View / Owner portal</span>
       <button id="sign-out" hidden>Sign out</button>
     </header>
@@ -24,64 +24,40 @@
         <p class="eyebrow">Your record, kept up to date.</p>
         <h1 id="login-title">A little more<br />of the story.</h1>
         <p>
-          Log a summit, add a photo, or plan the next outing. Only Nolan’s
-          GitHub account can save changes.
+          Log a summit, add a photo, or plan the next outing. Enter your owner
+          password to make changes.
         </p>
         <form id="login-form">
-          <label for="token">GitHub access token</label>
+          <label for="password">Owner password</label>
           <input
-            id="token"
+            id="password"
+            name="password"
             type="password"
+            autocomplete="current-password"
+            maxlength="128"
+            aria-describedby="login-hint"
             required
-            autocomplete="off"
-            autocapitalize="off"
-            spellcheck="false"
-            aria-describedby="token-help"
+            disabled
           />
-          <p id="token-help" class="hint">
-            Your token stays in memory for this tab only. Signing out or
-            reloading clears it. Never share it or paste it into chat.
-          </p>
-          <button class="primary" id="connect" type="submit">
-            Connect GitHub
+          <button class="primary" id="connect" type="submit" disabled>
+            Sign in
           </button>
+          <p class="hint" id="login-hint">
+            Just your password. No GitHub sign-in or token to paste. Sign out
+            when you’re finished on a shared device.
+          </p>
         </form>
         <details>
-          <summary>First time? Create a restricted token</summary>
-          <ol>
-            <li>
-              Open
-              <a
-                href="https://github.com/settings/personal-access-tokens/new"
-                target="_blank"
-                rel="noopener noreferrer"
-                >GitHub’s fine-grained token settings</a
-              >
-              while signed in as <strong>nclan1</strong>.
-            </li>
-            <li>
-              Name it “52WAV owner portal” and choose an expiration, such as 30
-              days.
-            </li>
-            <li>
-              Set resource owner to <strong>nclan1</strong>. Under repository
-              access, choose
-              <strong>Only select repositories → 52wav-progress</strong>.
-            </li>
-            <li>
-              Under repository permissions, set
-              <strong>Contents → Read and write</strong>. Leave other
-              permissions unchanged.
-            </li>
-            <li>
-              Generate the token and enter it above. You will need a new token
-              when it expires.
-            </li>
-          </ol>
+          <summary>How owner sign-in works</summary>
+          <p class="hint">
+            Your password is checked securely by the server. A private session
+            keeps you signed in for up to eight hours, including after a page
+            reload. Repeated sign-in attempts are temporarily limited.
+          </p>
           <p class="hint">
             Saving creates a GitHub update automatically—no terminal or manual
-            commits. The log and photos are public. The token can edit this
-            repository, so use it only on your trusted, HTTPS portal.
+            commits. The log and photos, including their repository history, are
+            public. Only publish information you want everyone to see.
           </p>
         </details>
       </section>
@@ -198,10 +174,8 @@
       </section>
       <p id="message" role="status" aria-live="polite"></p>
       <p id="secure-warning" hidden>
-        This portal needs HTTPS before you enter a token.
-        <a href="https://nclan1.github.io/52wav-preview/admin/"
-          >Open the secure fallback portal</a
-        >.
+        Owner sign-in requires HTTPS. Open the secure owner portal from the
+        tracker before signing in.
       </p>
     </main>
   </body>

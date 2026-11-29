@@ -1,0 +1,4 @@
+/.amp/
+/tests/
+.env*
+/CNAME
