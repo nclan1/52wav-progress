@@ -172,6 +172,7 @@ function showEntry(id) {
   $("route").value = entry.log.route;
   $("miles").value = entry.log.miles ?? "";
   $("gain").value = entry.log.gainFt ?? "";
+  $("view-rating").value = entry.log.viewRating ?? "";
   $("note").value = entry.log.note;
   $("photo-alt").value = entry.log.photo?.alt || "";
   const url = entry.log.photo?.url || entry.log.photo;
@@ -375,6 +376,8 @@ $("editor").addEventListener("submit", async (event) => {
   entry.log.route = $("route").value.trim();
   entry.log.miles = $("miles").value === "" ? null : Number($("miles").value);
   entry.log.gainFt = $("gain").value === "" ? null : Number($("gain").value);
+  entry.log.viewRating =
+    $("view-rating").value === "" ? null : Number($("view-rating").value);
   entry.log.note = $("note").value.trim();
   if (removePhoto) entry.log.photo = null;
   if (entry.log.photo && !photoBlob) {

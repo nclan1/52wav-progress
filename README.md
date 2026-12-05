@@ -4,7 +4,7 @@ A tracker for New Hampshire’s official **2025** 52 With a View list. The publi
 
 ## Owner editing
 
-Open **Owner portal** in the tracker footer (`admin/`), enter your password, and choose a peak. You can change summit completion and dates, hike date, route, miles, elevation gain, notes, next-outing selections, and a photo per entry. No GitHub sign-in, browser token entry, or manual commits are needed.
+Open **Owner portal** in the tracker footer (`admin/`), enter your password, and choose a peak. You can change summit completion and dates, hike date, route, miles, elevation gain, notes, your personal view rating (1–10), next-outing selections, and a photo per entry. View ratings appear with your trip notes, not the peak information; leave the rating blank to keep it unrated or clear a previous score. No GitHub sign-in, browser token entry, or manual commits are needed.
 
 - The server stores a salted **scrypt password hash**, not your plaintext password. The setup utility requires a unique 16–128-character password; prefer a password-manager-generated password or a long random passphrase. Scrypt uses N=131072, r=8, p=1 and constant-time key comparison. Passwords are not trimmed.
 - Successful login creates a random 256-bit session cookie: **HttpOnly, Secure, SameSite=Strict, host-only**, with an absolute eight-hour lifetime. Only a hash of the session ID and its expiry are stored in Redis. Reloading or restarting a server preserves a valid session. Signing out deletes the server-side session, so even a copied cookie stops working.

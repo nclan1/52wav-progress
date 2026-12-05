@@ -1,10 +1,7 @@
 {
   "title": "Nolan's 52WAV Progression",
   "edition": 2025,
-  "nextUp": [
-    34,
-    26
-  ],
+  "nextUp": [34, 26],
   "bundlePolicy": "The official 2025 list requires both Doubleheads for one entry, and Welch plus Dickey for one entry. Middle Sister, Eagle Crag and Owlshead are individual entries. Morgan/Percival and North/South Baldface remain separate entries, even when hiked together.",
   "sources": [
     "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
@@ -41,16 +38,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Sandwich",
       "town": "Waterville Valley",
-      "viewRating": 7,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=7004",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -81,16 +77,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Presidential",
       "town": "Beans Grant",
-      "viewRating": 9,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6968",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -111,10 +106,7 @@
           "elevationFt": 2465,
           "secondSourceElevationFt": 2460,
           "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=25448",
-          "secondSourceElevationRangeFt": [
-            2460,
-            2500
-          ],
+          "secondSourceElevationRangeFt": [2460, 2500],
           "secondSourceElevationQualifier": "lower bound of closed contour",
           "done": false,
           "date": null
@@ -130,24 +122,19 @@
       "townSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
       "replacesUserEntry": "Mt. Starr King",
       "nameNotes": "Official Bald Peak, Easton, on the trail to the Kinsmans; not Bald Mountain or another Bald Peak.",
-      "secondSourceElevationRangeFt": [
-        2460,
-        2500
-      ],
+      "secondSourceElevationRangeFt": [2460, 2500],
       "secondSourceElevationQualifier": "lower bound of closed contour, not exact point elevation",
       "secondSourceElevationDatum": "NAVD88",
-      "viewRating": null,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=25448",
-      "viewRatingSource": null,
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
-      },
-      "ratingNote": "No verified summit-view rating in the supplied source. A hike rating is not a view rating."
+        "photo": null,
+        "viewRating": null
+      }
     },
     {
       "id": 4,
@@ -177,16 +164,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Pilot",
       "town": "Kilkenny",
-      "viewRating": 8,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6875",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -217,16 +203,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Carter",
       "town": "Shelburne",
-      "viewRating": 9,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=18304",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -257,16 +242,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Western Nash Stream",
       "town": "Stratford",
-      "viewRating": 8,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=18307",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -297,16 +281,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Baldface",
       "town": "Beans Purchase",
-      "viewRating": 10,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6987",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -337,16 +320,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Mahoosuc",
       "town": "Success",
-      "viewRating": 8,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6890",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -381,16 +363,15 @@
       "townSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
       "replacesUserEntry": "Cherry Mountain",
       "nameNotes": "Official Owlshead (Carroll); Peakbagger Cherry Mountain - Owlshead. Not the 4000-footer Owl's Head in the Pemigewasset Wilderness. Mount Martha is not part of this 2025 entry.",
-      "viewRating": 8,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12480",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -421,16 +402,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Baldface",
       "town": "Chatham",
-      "viewRating": 10,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12442",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -461,16 +441,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Sandwich",
       "town": "Albany",
-      "viewRating": 10,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=7005",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -501,16 +480,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Presidential",
       "town": "Sargents Purchase",
-      "viewRating": 7,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12612",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -541,16 +519,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Sandwich",
       "town": "Waterville Valley",
-      "viewRating": 7,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12517",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -582,16 +559,15 @@
       "elevationNotes": "Official 2025 page gives 3461 ft; Peakbagger gives 3440 ft. Use official height for display, retain disagreement.",
       "range": "Willey",
       "town": "Bethlehem",
-      "viewRating": 6,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6928",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -622,16 +598,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Eastern Nash Stream",
       "town": "Stratford",
-      "viewRating": 7,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=18308",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -652,10 +627,7 @@
           "elevationFt": 3426,
           "secondSourceElevationFt": 3400,
           "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=136676",
-          "secondSourceElevationRangeFt": [
-            3400,
-            3440
-          ],
+          "secondSourceElevationRangeFt": [3400, 3440],
           "secondSourceElevationQualifier": "lower bound of closed contour",
           "done": false,
           "date": null
@@ -665,25 +637,21 @@
       "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
       "elevationDifferenceFt": 26,
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-      "secondSourceElevationRangeFt": [
-        3400,
-        3440
-      ],
+      "secondSourceElevationRangeFt": [3400, 3440],
       "secondSourceElevationQualifier": "lower bound of closed contour, not exact point elevation",
       "secondSourceElevationDatum": "NGVD29",
       "nameNotes": "Use the southwest/south summit ledges, not the difficult true summit. Peakbagger explicitly says 52WAV hikers need only reach these ledges (pid=136676).",
       "range": "Presidential",
       "town": "Sargents Purchase",
-      "viewRating": 8,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=136676",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       },
       "bundleNote": "The trail’s southern outlook is the hiking destination; official listed mountain elevation and outlook elevation differ."
     },
@@ -715,16 +683,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Northern Lakes",
       "town": "Pittsburg",
-      "viewRating": 9,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12524",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -755,16 +722,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Moat",
       "town": "Bartlett",
-      "viewRating": 9,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12565",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -797,16 +763,15 @@
       "elevationNotes": "Official page gives 3340 ft; Peakbagger lidar gives 3337.9 ft. Preserve official displayed value.",
       "range": "Sandwich",
       "town": "Albany",
-      "viewRating": 10,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12621",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       },
       "bundleNote": "Middle Sister is the listed summit; all three sisters are not required."
     },
@@ -838,16 +803,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Kearsarge North Area",
       "town": "Chatham",
-      "viewRating": 10,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6988",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -878,16 +842,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Middle Connecticut River",
       "town": "Lyme",
-      "viewRating": 7,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6734",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -920,16 +883,15 @@
       "elevationNotes": "Official page gives south peak as 3100 ft; Peakbagger gives 3080 ft NGVD29. This is the south knob; original user 3198 ft refers to the main mountain.",
       "range": "Sandwich",
       "town": "Albany",
-      "viewRating": 7,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=32002",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       },
       "bundleNote": "The listed destination is the south peak/outlook, not the higher wooded summit."
     },
@@ -961,16 +923,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Moat",
       "town": "Bartlett",
-      "viewRating": 10,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6946",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1001,16 +962,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Carter",
       "town": "Beans Purchase",
-      "viewRating": 8,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12515",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1041,9 +1001,7 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Monadnock Area",
       "town": "Jaffrey",
-      "viewRating": 7,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6744",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": "2025-08-24",
         "route": "Mount Monadnock via White Dot and White Cross Trails",
@@ -1053,7 +1011,8 @@
         "photo": {
           "url": "https://raw.githubusercontent.com/nclan1/52wav-progress/main/photos/25-86305610-a096-4d6b-bcdc-c80c670fcdac.jpg",
           "alt": "Very cloudy summit"
-        }
+        },
+        "viewRating": null
       }
     },
     {
@@ -1084,16 +1043,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Cardigan Area",
       "town": "Orange",
-      "viewRating": 9,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6736",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1124,16 +1082,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Presidential",
       "town": "Hadleys Purchase",
-      "viewRating": 9,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12533",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1178,16 +1135,15 @@
       "bundleNotes": "The official 2025 list marks these two neighboring peaks with *, meaning combined into one hike for the list. Both summits are required for tracker completion.",
       "range": "Baldface",
       "town": "Jackson",
-      "viewRating": 9,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12573",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1208,10 +1164,7 @@
           "elevationFt": 3020,
           "secondSourceElevationFt": 3020,
           "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=23548",
-          "secondSourceElevationRangeFt": [
-            3020,
-            3040
-          ],
+          "secondSourceElevationRangeFt": [3020, 3040],
           "secondSourceElevationQualifier": "lower bound of closed contour",
           "done": false,
           "date": null
@@ -1221,25 +1174,21 @@
       "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
       "elevationDifferenceFt": 0,
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-      "secondSourceElevationRangeFt": [
-        3020,
-        3040
-      ],
+      "secondSourceElevationRangeFt": [3020, 3040],
       "secondSourceElevationQualifier": "lower bound of closed contour, not exact point elevation",
       "secondSourceElevationDatum": "NAVD88",
       "nameNotes": "Eagle Crag alone in the official 2025 list; Mt. Meader is not a required summit. This differs from the older NH Family Hikes paired entry.",
       "range": "Baldface",
       "town": "Beans Purchase",
-      "viewRating": 8,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=23548",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1270,16 +1219,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Presidential",
       "town": "Bartlett",
-      "viewRating": 7,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12552",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1310,16 +1258,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Ossipee",
       "town": "Moultonborough",
-      "viewRating": 8,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6745",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1351,16 +1298,15 @@
       "elevationNotes": "Official page retains 2965 ft; Peakbagger lidar gives 2952.4 ft. Preserve official value despite discrepancy.",
       "range": "Pilot",
       "town": "Kilkenny",
-      "viewRating": 8,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=28966",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1391,16 +1337,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Baldface",
       "town": "Chatham",
-      "viewRating": 7,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=23549",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1431,16 +1376,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Kearsarge Area",
       "town": "Wilmot",
-      "viewRating": 8,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6741",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1472,16 +1416,15 @@
       "nameNotes": "Official Mt. Cube (South Peak); Peakbagger calls this summit Mount Cube. North Peak is not a required summit.",
       "range": "Middle Connecticut River",
       "town": "Orford",
-      "viewRating": 8,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6733",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1512,16 +1455,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Stinson-Carr-Kineo",
       "town": "Rumney",
-      "viewRating": 6,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12614",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1552,9 +1494,7 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Willey",
       "town": "Harts Location",
-      "viewRating": 8,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6929",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": "2025-08-20",
         "route": "Mount Willard Trail",
@@ -1564,7 +1504,8 @@
         "photo": {
           "url": "https://raw.githubusercontent.com/nclan1/52wav-progress/main/photos/37-f17916bf-2daa-49b3-a5c9-bd87cf0a49d0.jpg",
           "alt": "Big valley of Crawford notch"
-        }
+        },
+        "viewRating": null
       }
     },
     {
@@ -1595,16 +1536,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Benton",
       "town": "Benton",
-      "viewRating": 7,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12462",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1625,10 +1565,7 @@
           "elevationFt": 2772,
           "secondSourceElevationFt": 2760,
           "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12605",
-          "secondSourceElevationRangeFt": [
-            2760,
-            2780
-          ],
+          "secondSourceElevationRangeFt": [2760, 2780],
           "secondSourceElevationQualifier": "lower bound of closed contour",
           "done": false,
           "date": null
@@ -1638,24 +1575,20 @@
       "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
       "elevationDifferenceFt": 12,
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-      "secondSourceElevationRangeFt": [
-        2760,
-        2780
-      ],
+      "secondSourceElevationRangeFt": [2760, 2780],
       "secondSourceElevationQualifier": "lower bound of closed contour, not exact point elevation",
       "secondSourceElevationDatum": "NAVD88",
       "range": "Moat",
       "town": "Albany",
-      "viewRating": 9,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12605",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1700,16 +1633,15 @@
       "bundleNotes": "The official 2025 list marks these two neighboring peaks with *, meaning combined into one hike for the list. Both summits are required for tracker completion.",
       "range": "Lincoln-Waterville Area",
       "town": "Waterville Valley",
-      "viewRating": 9,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12491",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1740,16 +1672,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Sandwich",
       "town": "Waterville Valley",
-      "viewRating": 8,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12584",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1780,16 +1711,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Moat",
       "town": "Bartlett",
-      "viewRating": 7,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=42616",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1825,19 +1755,17 @@
       "replacesUserEntry": "Blueberry Mountain",
       "secondSourceTown": "Bartlett",
       "townNotes": "NH Family Hikes explicitly places the summit in Bartlett and the trailhead in Jackson; the official announcement uses Jackson as its locality.",
-      "viewRating": null,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12516",
-      "viewRatingSource": null,
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       },
-      "bundleNote": "Summit in Bartlett; trailhead in Jackson. The official announcement calls this Iron Mountain, Jackson.",
-      "ratingNote": "No verified summit-view rating in the supplied source. A hike rating is not a view rating."
+      "bundleNote": "Summit in Bartlett; trailhead in Jackson. The official announcement calls this Iron Mountain, Jackson."
     },
     {
       "id": 44,
@@ -1867,16 +1795,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Sandwich",
       "town": "Sandwich",
-      "viewRating": 7,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=23550",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1907,16 +1834,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Ossipee",
       "town": "Moultonborough",
-      "viewRating": 7,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=25686",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1947,16 +1873,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Kinsman",
       "town": "Lincoln",
-      "viewRating": 7,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12554",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -1987,16 +1912,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Mahoosuc",
       "town": "Shelburne",
-      "viewRating": 6,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6893",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -2027,16 +1951,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Little River",
       "town": "Bethlehem",
-      "viewRating": 8,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12526",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -2067,16 +1990,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Sandwich",
       "town": "Albany",
-      "viewRating": 6,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12508",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -2107,16 +2029,15 @@
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
       "range": "Presidential",
       "town": "Gorham",
-      "viewRating": 9,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=6949",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": null,
         "route": "",
         "miles": null,
         "gainFt": null,
         "note": "",
-        "photo": null
+        "photo": null,
+        "viewRating": null
       }
     },
     {
@@ -2137,10 +2058,7 @@
           "elevationFt": 2213,
           "secondSourceElevationFt": 2200,
           "elevationSource": "https://www.peakbagger.com/peak.aspx?pid=12549",
-          "secondSourceElevationRangeFt": [
-            2200,
-            2240
-          ],
+          "secondSourceElevationRangeFt": [2200, 2240],
           "secondSourceElevationQualifier": "lower bound of closed contour",
           "done": true,
           "date": "2026-11-29"
@@ -2150,18 +2068,13 @@
       "elevationSource": "https://overthehillhikers.blogspot.com/p/official-52-with-view-list.html",
       "elevationDifferenceFt": 13,
       "sourceList": "https://www.peakbagger.com/list.aspx?lid=5170",
-      "secondSourceElevationRangeFt": [
-        2200,
-        2240
-      ],
+      "secondSourceElevationRangeFt": [2200, 2240],
       "secondSourceElevationQualifier": "lower bound of closed contour, not exact point elevation",
       "secondSourceElevationDatum": "NAVD88",
       "elevationNotes": "Official 2025 page gives Morgan 2213 ft and Percival 2200 ft. Peakbagger gives Morgan 2200-2240 ft and Percival 2212 ft NGVD29. Do not silently swap the official displayed heights; discrepancy remains.",
       "range": "Squam",
       "town": "Campton",
-      "viewRating": 8,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12549",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": "2026-11-29",
         "route": "Mount Morgan and Mount Percival Loop",
@@ -2171,7 +2084,8 @@
         "photo": {
           "url": "https://raw.githubusercontent.com/nclan1/52wav-progress/main/photos/51-cf39320e-1916-4c9b-af63-fc7419ef348e.jpg",
           "alt": "Sitting above the lakes, with a snack in hand"
-        }
+        },
+        "viewRating": null
       }
     },
     {
@@ -2203,9 +2117,7 @@
       "elevationNotes": "Official 2025 page gives Percival 2200 ft; Peakbagger gives 2212 ft NGVD29. Official Morgan is 2213 ft. Preserve official figures; apparent height/name discrepancy remains unresolved.",
       "range": "Squam",
       "town": "Campton",
-      "viewRating": 8,
       "secondElevationSource": "https://www.peakbagger.com/peak.aspx?pid=12555",
-      "viewRatingSource": "https://www.nhfamilyhikes.com/52WAV.php",
       "log": {
         "date": "2026-11-29",
         "route": "Mount Morgan and Mount Percival Loop",
@@ -2215,7 +2127,8 @@
         "photo": {
           "url": "https://raw.githubusercontent.com/nclan1/52wav-progress/main/photos/52-4e06d3b3-6a46-4545-b3d6-5da2dcb3623d.jpg",
           "alt": "View of mountains above"
-        }
+        },
+        "viewRating": null
       }
     }
   ]

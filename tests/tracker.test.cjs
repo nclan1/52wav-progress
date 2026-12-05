@@ -370,6 +370,72 @@ test("owner saves Unicode logs and bundle completion; visitors and fallback see 
   }
 });
 
+test("personal view ratings save, reload, appear only with notes, and can be cleared", async () => {
+  const app = await setup();
+  try {
+    const { page, backend } = app;
+    assert.ok(
+      original.entries.every(
+        (entry) =>
+          !("viewRating" in entry) &&
+          !("viewRatingSource" in entry) &&
+          entry.log.viewRating === null,
+      ),
+    );
+    await connect(page);
+    assert.equal(await page.locator("#view-rating").inputValue(), "");
+    await page.locator("#view-rating").fill("8");
+    await page.locator("#save").click();
+    await page.getByRole("status").filter({ hasText: "Saved." }).waitFor();
+    assert.equal(
+      backend.data.entries.find((entry) => entry.id === 51).log.viewRating,
+      8,
+    );
+    await page.reload();
+    await page.locator("#workspace").waitFor({ state: "visible" });
+    assert.equal(await page.locator("#view-rating").inputValue(), "8");
+    for (const site of [base, `${base}/52wav-preview/`]) {
+      await page.goto(site);
+      await page.locator("#main").waitFor({ state: "visible" });
+      await page.locator('.pin[data-id="51"]').focus();
+      await page.keyboard.press("Enter");
+      assert.deepEqual(
+        await page.locator("#detail-content > dl dt").allTextContents(),
+        ["Elevation", "Range", "Town"],
+      );
+      assert.equal(
+        await page
+          .locator(".empty-log dt", { hasText: "My view rating" })
+          .locator("+ dd")
+          .textContent(),
+        "8 / 10",
+      );
+    }
+    await page.goto(`${page.portalBase}/admin/`);
+    await page.locator("#workspace").waitFor({ state: "visible" });
+    await page.locator("#view-rating").fill("");
+    await page.locator("#save").click();
+    await page.getByRole("status").filter({ hasText: "Saved." }).waitFor();
+    assert.equal(
+      backend.data.entries.find((entry) => entry.id === 51).log.viewRating,
+      null,
+    );
+    await page.goto(base);
+    await page.locator("#main").waitFor({ state: "visible" });
+    await page.locator('.pin[data-id="51"]').focus();
+    await page.keyboard.press("Enter");
+    assert.equal(
+      await page
+        .locator("#detail-content")
+        .getByText("8 / 10", { exact: true })
+        .count(),
+      0,
+    );
+  } finally {
+    await app.close();
+  }
+});
+
 test("password login rejects guesses; private sessions survive reload and restart but sign out revokes them", async () => {
   const app = await setup();
   try {
@@ -744,6 +810,10 @@ test("write APIs reject cross-site requests, invalid edits, arbitrary paths, and
       { ...edit, log: { ...edit.log, date: "2026-02-30" } },
       { ...edit, log: { ...edit.log, miles: -1 } },
       { ...edit, log: { ...edit.log, gainFt: 1.5 } },
+      ...[0, 11, 7.5, "8"].map((viewRating) => ({
+        ...edit,
+        log: { ...edit.log, viewRating },
+      })),
       {
         ...edit,
         log: {

@@ -20,6 +20,7 @@ const log = z.strictObject({
   route: z.string().trim().max(300),
   miles: z.number().min(0).max(1000).nullable(),
   gainFt: z.number().int().min(0).max(100000).nullable(),
+  viewRating: z.number().int().min(1).max(10).nullable().optional(),
   note: z.string().trim().max(10000),
   photo: z
     .strictObject({ url: z.string(), alt: z.string().trim().max(200) })
